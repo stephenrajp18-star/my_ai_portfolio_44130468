@@ -1,0 +1,1297 @@
+[
+    {
+        "review_id": "PUB001",
+        "complaints": [],
+        "hotel_branch": "Valentina (public-review summary)",
+        "stay_month": "May",
+        "rating": 5,
+        "review_text": "Guests praised the welcoming family-run staff and their useful recommendations for local restaurants and sightseeing."
+    },
+    {
+        "review_id": "PUB002",
+        "complaints": [],
+        "hotel_branch": "Grand Hotel Villa Politi (public-review summary)",
+        "stay_month": "May",
+        "rating": 5,
+        "review_text": "The reviewer enjoyed the peaceful park setting, elegant rooms, restaurant and attractive swimming-pool area."
+    },
+    {
+        "review_id": "PUB003",
+        "complaints": [],
+        "hotel_branch": "La Finestra sul Mare (public-review summary)",
+        "stay_month": "June",
+        "rating": 5,
+        "review_text": "The hosts were described as friendly and responsive; the property was near the port and local dining options."
+    },
+    {
+        "review_id": "PUB004",
+        "complaints": [],
+        "hotel_branch": "La Mensa Ponderaria (public-review summary)",
+        "stay_month": "April",
+        "rating": 5,
+        "review_text": "The reviewer liked the apartment's authentic character and its central location in Tivoli."
+    },
+    {
+        "review_id": "PUB005",
+        "complaints": [],
+        "hotel_branch": "The Stopover Suite House 2 (public-review summary)",
+        "stay_month": "August",
+        "rating": 5,
+        "review_text": "The guest described the property as a great place managed by amazing hosts."
+    },
+    {
+        "review_id": "PUB006",
+        "complaints": [
+            {
+                "complaint": "Persistent bathroom smell",
+                "department": "Housekeeping",
+                "severity": "Medium",
+                "evidence": "persistent bathroom smell"
+            }
+        ],
+        "hotel_branch": "Il Poggio Casa di Rena (public-review summary)",
+        "stay_month": "May",
+        "rating": 5,
+        "review_text": "The reviewer appreciated the freshly painted rooms, tiled floors and shaded patio, but disliked a persistent bathroom smell."
+    },
+    {
+        "review_id": "PUB007",
+        "complaints": [],
+        "hotel_branch": "Affittacamere Da Flo (public-review summary)",
+        "stay_month": "June",
+        "rating": 5,
+        "review_text": "The family liked the clean rooms and the very short walk to the beach and nearby coffee and gelato."
+    },
+    {
+        "review_id": "PUB008",
+        "complaints": [
+            {
+                "complaint": "Uneven bathroom levels",
+                "department": "Maintenance",
+                "severity": "Medium",
+                "evidence": "uneven bathroom levels"
+            },
+            {
+                "complaint": "Low sloping ceiling",
+                "department": "Maintenance",
+                "severity": "Low",
+                "evidence": "low sloping ceiling"
+            }
+        ],
+        "hotel_branch": "Gianicolo Penny's Garden (public-review summary)",
+        "stay_month": "June",
+        "rating": 4,
+        "review_text": "The apartment and private garden were appreciated; the reviewer noted uneven bathroom levels and a low sloping ceiling."
+    },
+    {
+        "review_id": "PUB009",
+        "complaints": [
+            {
+                "complaint": "Parking requires a walk",
+                "department": "Front Desk",
+                "severity": "Low",
+                "evidence": "parking involved a walk"
+            }
+        ],
+        "hotel_branch": "Hotel Villa Bellavista (public-review summary)",
+        "stay_month": "August",
+        "rating": 5,
+        "review_text": "The reviewer praised the sea view, attentive staff, clean rooms and breakfast, while warning that parking involved a walk."
+    },
+    {
+        "review_id": "PUB010",
+        "complaints": [],
+        "hotel_branch": "Re Dionisio Luxury Suites (public-review summary)",
+        "stay_month": "May",
+        "rating": 5,
+        "review_text": "The guest liked the beautiful room, patio and view, although the top-floor unit became warm."
+    },
+    {
+        "review_id": "PUB011",
+        "complaints": [],
+        "hotel_branch": "Hotel Silla (public-review summary)",
+        "stay_month": "August",
+        "rating": 5,
+        "review_text": "The guest praised the location, helpful local recommendations and breakfast, and wished the stay had been longer."
+    },
+    {
+        "review_id": "PUB012",
+        "complaints": [
+            {
+                "complaint": "Parking distance too far from the property",
+                "department": "Front Desk",
+                "severity": "Low",
+                "evidence": "parking was far from the property"
+            }
+        ],
+        "hotel_branch": "Relais Ena (public-review summary)",
+        "stay_month": "July",
+        "rating": 5,
+        "review_text": "The breakfast and staff received praise; the reviewer suggested a shuttle because parking was far from the property."
+    },
+    {
+        "review_id": "PUB013",
+        "complaints": [],
+        "hotel_branch": "Sea Room Sorrento (public-review summary)",
+        "stay_month": "May",
+        "rating": 5,
+        "review_text": "The guest liked the convenient location near the station, clean facilities and attractive view."
+    },
+    {
+        "review_id": "PUB014",
+        "complaints": [],
+        "hotel_branch": "Ostello e Camere Private Prima Luce Foresteria (public-review summary)",
+        "stay_month": "June",
+        "rating": 5,
+        "review_text": "The reviewer praised the accommodating staff and clean facilities, especially the support during a motorcycle breakdown."
+    },
+    {
+        "review_id": "PUB015",
+        "complaints": [],
+        "hotel_branch": "B&B Sorrento Central (public-review summary)",
+        "stay_month": "June",
+        "rating": 5,
+        "review_text": "The reviewer praised the staff, comfortable beds, clean room and special breakfast accommodation for a child."
+    },
+    {
+        "review_id": "PUB016",
+        "complaints": [
+            {
+                "complaint": "Property difficult to identify from outside",
+                "department": "Front Desk",
+                "severity": "Low",
+                "evidence": "found the property difficult to identify from outside"
+            }
+        ],
+        "hotel_branch": "CinqueSuites Ortigia (public-review summary)",
+        "stay_month": "July",
+        "rating": 4,
+        "review_text": "The guest liked the room, nearby restaurant, in-room washer and patio, but found the property difficult to identify from outside."
+    },
+    {
+        "review_id": "PUB017",
+        "complaints": [],
+        "hotel_branch": "NYX Hotel Milan by Leonardo Hotels (public-review summary)",
+        "stay_month": "July",
+        "rating": 5,
+        "review_text": "The guest reported that the hotel was clean, had good-sized rooms and was very close to the central station."
+    },
+    {
+        "review_id": "PUB018",
+        "complaints": [],
+        "hotel_branch": "Residenza Dei Dogi (public-review summary)",
+        "stay_month": "June",
+        "rating": 5,
+        "review_text": "The guest praised the historic building, location and responsive hosts who provided recommendations and arranged airport transport."
+    },
+    {
+        "review_id": "PUB019",
+        "complaints": [],
+        "hotel_branch": "Relais Pensiero (public-review summary)",
+        "stay_month": "May",
+        "rating": 5,
+        "review_text": "The reviewer described the property and overall stay as excellent."
+    },
+    {
+        "review_id": "PUB020",
+        "complaints": [
+            {
+                "complaint": "Lack of air conditioning",
+                "department": "Maintenance",
+                "severity": "Medium",
+                "evidence": "adding air conditioning because summer temperatures can be high"
+            }
+        ],
+        "hotel_branch": "Antico Borgo De' Frati (public-review summary)",
+        "stay_month": "June",
+        "rating": 5,
+        "review_text": "The guest enjoyed the property overall but suggested adding air conditioning because summer temperatures can be high."
+    },
+    {
+        "review_id": "PUB021",
+        "complaints": [
+            {
+                "complaint": "Negative atmosphere outside the building",
+                "department": "Maintenance",
+                "severity": "Low",
+                "evidence": "atmosphere outside the building"
+            }
+        ],
+        "hotel_branch": "Double A Luxury Room (public-review summary)",
+        "stay_month": "June",
+        "rating": 4,
+        "review_text": "The guest liked the location but commented negatively on the atmosphere outside the building."
+    },
+    {
+        "review_id": "PUB022",
+        "complaints": [
+            {
+                "complaint": "Neighbourhood was dirty",
+                "department": "Maintenance",
+                "severity": "Low",
+                "evidence": "found the surrounding neighbourhood dirty"
+            }
+        ],
+        "hotel_branch": "Hotel Trinacria (public-review summary)",
+        "stay_month": "May",
+        "rating": 4,
+        "review_text": "The reviewer enjoyed the coffee and praised two staff members, but found the surrounding neighbourhood dirty."
+    },
+    {
+        "review_id": "PUB023",
+        "complaints": [],
+        "hotel_branch": "Giuliana Apartment Vatican (public-review summary)",
+        "stay_month": "August",
+        "rating": 5,
+        "review_text": "The reviewer highlighted the easy check-in and excellent location."
+    },
+    {
+        "review_id": "PUB024",
+        "complaints": [],
+        "hotel_branch": "Spazio Gagarin Residence (public-review summary)",
+        "stay_month": "July",
+        "rating": 5,
+        "review_text": "The guest praised the newly renovated, spacious and clean rooms, comfortable beds, helpful staff and walkable location."
+    },
+    {
+        "review_id": "PUB025",
+        "complaints": [],
+        "hotel_branch": "Albergo Canazei (public-review summary)",
+        "stay_month": "July",
+        "rating": 5,
+        "review_text": "The reviewer said everything was good and reported no meaningful complaint."
+    },
+    {
+        "review_id": "PUB026",
+        "complaints": [
+            {
+                "complaint": "No advance notice about the absence of an elevator",
+                "department": "Front Desk",
+                "severity": "Medium",
+                "evidence": "lack of advance notice that there was no elevator"
+            },
+            {
+                "complaint": "Unhelpful service",
+                "department": "Front Desk",
+                "severity": "Low",
+                "evidence": "service as unhelpful"
+            }
+        ],
+        "hotel_branch": "B&B Le Marie (public-review summary)",
+        "stay_month": "August",
+        "rating": 1,
+        "review_text": "The guest complained about the lack of advance notice that there was no elevator and described the service as unhelpful."
+    },
+    {
+        "review_id": "PUB027",
+        "complaints": [],
+        "hotel_branch": "Hostel Brikette (public-review summary)",
+        "stay_month": "July",
+        "rating": 5,
+        "review_text": "The solo traveller described the hostel as welcoming and said they would gladly return."
+    },
+    {
+        "review_id": "PUB028",
+        "complaints": [
+            {
+                "complaint": "Evening noise",
+                "department": "Maintenance",
+                "severity": "Medium",
+                "evidence": "evening noise"
+            }
+        ],
+        "hotel_branch": "Royal House Fiumicino (public-review summary)",
+        "stay_month": "May",
+        "rating": 4,
+        "review_text": "The guest praised cleanliness, airport proximity, reliable shuttle service, value and friendly staff, but mentioned evening noise."
+    },
+    {
+        "review_id": "PUB029",
+        "complaints": [],
+        "hotel_branch": "Abitare al 42 (public-review summary)",
+        "stay_month": "June",
+        "rating": 5,
+        "review_text": "The guest described the breakfast as outstanding and the stay as a special experience."
+    },
+    {
+        "review_id": "PUB030",
+        "complaints": [
+            {
+                "complaint": "Room is too small",
+                "department": "Maintenance",
+                "severity": "Medium",
+                "evidence": "small room"
+            },
+            {
+                "complaint": "Drainage problem",
+                "department": "Maintenance",
+                "severity": "Medium",
+                "evidence": "drainage issue"
+            },
+            {
+                "complaint": "Poor lighting",
+                "department": "Maintenance",
+                "severity": "Medium",
+                "evidence": "poor lighting"
+            },
+            {
+                "complaint": "Noise disturbance",
+                "department": "Maintenance",
+                "severity": "Medium",
+                "evidence": "noise"
+            },
+            {
+                "complaint": "Lack of support staff",
+                "department": "Front Desk",
+                "severity": "Medium",
+                "evidence": "lack of support staff"
+            }
+        ],
+        "hotel_branch": "Luxury Navona (public-review summary)",
+        "stay_month": "August",
+        "rating": 3,
+        "review_text": "The reviewer liked the location but reported a small room, drainage issue, poor lighting, noise and lack of support staff."
+    },
+    {
+        "review_id": "SYN001",
+        "complaints": [],
+        "hotel_branch": "Chennai Marina Residency (synthetic)",
+        "stay_month": "March",
+        "rating": 4,
+        "review_text": "Check-in was smooth, the bed was comfortable and the housekeeping team was attentive."
+    },
+    {
+        "review_id": "SYN002",
+        "complaints": [
+            {
+                "complaint": "Noise disturbance due to poor sound insulation",
+                "department": "Maintenance",
+                "severity": "Medium",
+                "evidence": "Noise from the corridor disturbed us at night"
+            }
+        ],
+        "hotel_branch": "Bengaluru Garden Suites (synthetic)",
+        "stay_month": "August",
+        "rating": 1,
+        "review_text": "Noise from the corridor disturbed us at night and the sound insulation could be improved."
+    },
+    {
+        "review_id": "SYN003",
+        "complaints": [
+            {
+                "complaint": "Street noise early in the morning",
+                "department": "Maintenance",
+                "severity": "Medium",
+                "evidence": "street noise was noticeable early in the morning"
+            }
+        ],
+        "hotel_branch": "Mumbai Central Comfort Hotel (synthetic)",
+        "stay_month": "January",
+        "rating": 4,
+        "review_text": "We liked the comfortable bed and breakfast, although street noise was noticeable early in the morning."
+    },
+    {
+        "review_id": "SYN004",
+        "complaints": [],
+        "hotel_branch": "Hyderabad Pearl Inn (synthetic)",
+        "stay_month": "June",
+        "rating": 5,
+        "review_text": "Check-in was smooth, the bed was comfortable and the housekeeping team was attentive."
+    },
+    {
+        "review_id": "SYN005",
+        "complaints": [
+            {
+                "complaint": "Wi‑Fi connection kept dropping",
+                "department": "Maintenance",
+                "severity": "Medium",
+                "evidence": "Wi-Fi connection kept dropping"
+            },
+            {
+                "complaint": "Limited power outlets at desk area",
+                "department": "Maintenance",
+                "severity": "Medium",
+                "evidence": "limited power outlets"
+            }
+        ],
+        "hotel_branch": "Pune Riverside Hotel (synthetic)",
+        "stay_month": "November",
+        "rating": 3,
+        "review_text": "The Wi-Fi connection kept dropping and the desk area had limited power outlets."
+    },
+    {
+        "review_id": "SYN006",
+        "complaints": [
+            {
+                "complaint": "Elevator was slow during busy hours",
+                "department": "Maintenance",
+                "severity": "Medium",
+                "evidence": "the lift was slow during busy hours"
+            }
+        ],
+        "hotel_branch": "Coimbatore Hill View Lodge (synthetic)",
+        "stay_month": "April",
+        "rating": 3,
+        "review_text": "The property was clean and convenient, but the lift was slow during busy hours."
+    },
+    {
+        "review_id": "SYN007",
+        "complaints": [],
+        "hotel_branch": "Delhi Heritage Stay (synthetic)",
+        "stay_month": "September",
+        "rating": 5,
+        "review_text": "The front desk team was friendly and helped us arrange local transport."
+    },
+    {
+        "review_id": "SYN008",
+        "complaints": [
+            {
+                "complaint": "Noise disturbance due to poor sound insulation",
+                "department": "Maintenance",
+                "severity": "Medium",
+                "evidence": "Noise from the corridor disturbed us at night"
+            }
+        ],
+        "hotel_branch": "Kochi Harbour Boutique Hotel (synthetic)",
+        "stay_month": "February",
+        "rating": 2,
+        "review_text": "Noise from the corridor disturbed us at night and the sound insulation could be improved."
+    },
+    {
+        "review_id": "SYN009",
+        "complaints": [
+            {
+                "complaint": "Room furniture looked dated",
+                "department": "Maintenance",
+                "severity": "Low",
+                "evidence": "room furniture looked dated"
+            }
+        ],
+        "hotel_branch": "Jaipur Palace View Hotel (synthetic)",
+        "stay_month": "July",
+        "rating": 4,
+        "review_text": "The location was excellent and the staff were kind, but the room furniture looked dated."
+    },
+    {
+        "review_id": "SYN010",
+        "complaints": [],
+        "hotel_branch": "Singapore Orchard Stay (synthetic)",
+        "stay_month": "December",
+        "rating": 5,
+        "review_text": "Breakfast had a good variety and the location made it easy to reach nearby attractions."
+    },
+    {
+        "review_id": "SYN011",
+        "complaints": [
+            {
+                "complaint": "Wi‑Fi connection kept dropping",
+                "department": "Maintenance",
+                "severity": "Medium",
+                "evidence": "Wi-Fi connection kept dropping"
+            },
+            {
+                "complaint": "Desk area had limited power outlets",
+                "department": "Maintenance",
+                "severity": "Low",
+                "evidence": "desk area had limited power outlets"
+            }
+        ],
+        "hotel_branch": "Dubai Creekside Hotel (synthetic)",
+        "stay_month": "May",
+        "rating": 3,
+        "review_text": "The Wi-Fi connection kept dropping and the desk area had limited power outlets."
+    },
+    {
+        "review_id": "SYN012",
+        "complaints": [
+            {
+                "complaint": "Street noise was noticeable early in the morning",
+                "department": "Maintenance",
+                "severity": "Medium",
+                "evidence": "street noise was noticeable early in the morning"
+            }
+        ],
+        "hotel_branch": "Kuala Lumpur City Comfort (synthetic)",
+        "stay_month": "October",
+        "rating": 3,
+        "review_text": "We liked the comfortable bed and breakfast, although street noise was noticeable early in the morning."
+    },
+    {
+        "review_id": "SYN013",
+        "complaints": [],
+        "hotel_branch": "Chennai Marina Residency (synthetic)",
+        "stay_month": "March",
+        "rating": 4,
+        "review_text": "The property was peaceful, well maintained and good value for the price."
+    },
+    {
+        "review_id": "SYN014",
+        "complaints": [
+            {
+                "complaint": "Room cleaning was inadequate",
+                "department": "Housekeeping",
+                "severity": "Medium",
+                "evidence": "room needed better cleaning"
+            },
+            {
+                "complaint": "Bathroom exhaust fan not working",
+                "department": "Maintenance",
+                "severity": "Medium",
+                "evidence": "bathroom exhaust fan was not working"
+            }
+        ],
+        "hotel_branch": "Bengaluru Garden Suites (synthetic)",
+        "stay_month": "August",
+        "rating": 2,
+        "review_text": "The room needed better cleaning and the bathroom exhaust fan was not working."
+    },
+    {
+        "review_id": "SYN015",
+        "complaints": [
+            {
+                "complaint": "Street noise in the morning",
+                "department": "Maintenance",
+                "severity": "Medium",
+                "evidence": "street noise was noticeable early in the morning"
+            }
+        ],
+        "hotel_branch": "Mumbai Central Comfort Hotel (synthetic)",
+        "stay_month": "January",
+        "rating": 4,
+        "review_text": "We liked the comfortable bed and breakfast, although street noise was noticeable early in the morning."
+    },
+    {
+        "review_id": "SYN016",
+        "complaints": [],
+        "hotel_branch": "Hyderabad Pearl Inn (synthetic)",
+        "stay_month": "June",
+        "rating": 5,
+        "review_text": "We enjoyed the breakfast, convenient location and courteous service throughout the stay."
+    },
+    {
+        "review_id": "SYN017",
+        "complaints": [
+            {
+                "complaint": "Room too small and insufficient luggage space",
+                "department": "Maintenance",
+                "severity": "Medium",
+                "evidence": "room was smaller than expected and there was not enough space for luggage"
+            }
+        ],
+        "hotel_branch": "Pune Riverside Hotel (synthetic)",
+        "stay_month": "November",
+        "rating": 1,
+        "review_text": "The room was smaller than expected and there was not enough space for luggage."
+    },
+    {
+        "review_id": "SYN018",
+        "complaints": [
+            {
+                "complaint": "Street noise early in the morning",
+                "department": "Maintenance",
+                "severity": "Medium",
+                "evidence": "street noise was noticeable early in the morning"
+            }
+        ],
+        "hotel_branch": "Coimbatore Hill View Lodge (synthetic)",
+        "stay_month": "April",
+        "rating": 3,
+        "review_text": "We liked the comfortable bed and breakfast, although street noise was noticeable early in the morning."
+    },
+    {
+        "review_id": "SYN019",
+        "complaints": [],
+        "hotel_branch": "Delhi Heritage Stay (synthetic)",
+        "stay_month": "September",
+        "rating": 5,
+        "review_text": "The property was peaceful, well maintained and good value for the price."
+    },
+    {
+        "review_id": "SYN020",
+        "complaints": [
+            {
+                "complaint": "Air conditioning was inconsistent and took a long time to cool",
+                "department": "Maintenance",
+                "severity": "Medium",
+                "evidence": "air conditioning was inconsistent"
+            }
+        ],
+        "hotel_branch": "Kochi Harbour Boutique Hotel (synthetic)",
+        "stay_month": "February",
+        "rating": 2,
+        "review_text": "The air conditioning was inconsistent and the room took a long time to cool."
+    },
+    {
+        "review_id": "SYN021",
+        "complaints": [
+            {
+                "complaint": "Street noise was noticeable early in the morning",
+                "department": "Maintenance",
+                "severity": "Medium",
+                "evidence": "street noise was noticeable early in the morning"
+            }
+        ],
+        "hotel_branch": "Jaipur Palace View Hotel (synthetic)",
+        "stay_month": "July",
+        "rating": 4,
+        "review_text": "We liked the comfortable bed and breakfast, although street noise was noticeable early in the morning."
+    },
+    {
+        "review_id": "SYN022",
+        "complaints": [],
+        "hotel_branch": "Singapore Orchard Stay (synthetic)",
+        "stay_month": "December",
+        "rating": 5,
+        "review_text": "We enjoyed the breakfast, convenient location and courteous service throughout the stay."
+    },
+    {
+        "review_id": "SYN023",
+        "complaints": [
+            {
+                "complaint": "Hot water was unreliable in the morning",
+                "department": "Maintenance",
+                "severity": "Medium",
+                "evidence": "Hot water was unreliable in the morning"
+            },
+            {
+                "complaint": "Maintenance took time to respond",
+                "department": "Maintenance",
+                "severity": "Low",
+                "evidence": "maintenance took time to respond"
+            }
+        ],
+        "hotel_branch": "Dubai Creekside Hotel (synthetic)",
+        "stay_month": "May",
+        "rating": 3,
+        "review_text": "Hot water was unreliable in the morning and maintenance took time to respond."
+    },
+    {
+        "review_id": "SYN024",
+        "complaints": [
+            {
+                "complaint": "Unreliable Wi-Fi",
+                "department": "Maintenance",
+                "severity": "Medium",
+                "evidence": "Wi-Fi could be more reliable"
+            }
+        ],
+        "hotel_branch": "Kuala Lumpur City Comfort (synthetic)",
+        "stay_month": "October",
+        "rating": 3,
+        "review_text": "Service was friendly and the room was tidy, though the Wi-Fi could be more reliable."
+    },
+    {
+        "review_id": "SYN025",
+        "complaints": [],
+        "hotel_branch": "Chennai Marina Residency (synthetic)",
+        "stay_month": "March",
+        "rating": 4,
+        "review_text": "The front desk team was friendly and helped us arrange local transport."
+    },
+    {
+        "review_id": "SYN026",
+        "complaints": [
+            {
+                "complaint": "Room size too small and insufficient luggage space",
+                "department": "Maintenance",
+                "severity": "Medium",
+                "evidence": "not enough space for luggage"
+            }
+        ],
+        "hotel_branch": "Bengaluru Garden Suites (synthetic)",
+        "stay_month": "August",
+        "rating": 2,
+        "review_text": "The room was smaller than expected and there was not enough space for luggage."
+    },
+    {
+        "review_id": "SYN027",
+        "complaints": [
+            {
+                "complaint": "Street noise early in the morning",
+                "department": "Maintenance",
+                "severity": "Medium",
+                "evidence": "street noise was noticeable early in the morning"
+            }
+        ],
+        "hotel_branch": "Mumbai Central Comfort Hotel (synthetic)",
+        "stay_month": "January",
+        "rating": 4,
+        "review_text": "We liked the comfortable bed and breakfast, although street noise was noticeable early in the morning."
+    },
+    {
+        "review_id": "SYN028",
+        "complaints": [],
+        "hotel_branch": "Hyderabad Pearl Inn (synthetic)",
+        "stay_month": "June",
+        "rating": 5,
+        "review_text": "The front desk team was friendly and helped us arrange local transport."
+    },
+    {
+        "review_id": "SYN029",
+        "complaints": [
+            {
+                "complaint": "Check-in process took longer than expected",
+                "department": "Front Desk",
+                "severity": "Medium",
+                "evidence": "check-in process took longer than expected"
+            },
+            {
+                "complaint": "Staff communication was unclear",
+                "department": "Front Desk",
+                "severity": "Medium",
+                "evidence": "staff communication was unclear"
+            }
+        ],
+        "hotel_branch": "Pune Riverside Hotel (synthetic)",
+        "stay_month": "November",
+        "rating": 3,
+        "review_text": "The check-in process took longer than expected and staff communication was unclear."
+    },
+    {
+        "review_id": "SYN030",
+        "complaints": [
+            {
+                "complaint": "Lift was slow during busy hours",
+                "department": "Maintenance",
+                "severity": "Medium",
+                "evidence": "the lift was slow during busy hours"
+            }
+        ],
+        "hotel_branch": "Coimbatore Hill View Lodge (synthetic)",
+        "stay_month": "April",
+        "rating": 3,
+        "review_text": "The property was clean and convenient, but the lift was slow during busy hours."
+    },
+    {
+        "review_id": "SYN031",
+        "complaints": [],
+        "hotel_branch": "Delhi Heritage Stay (synthetic)",
+        "stay_month": "September",
+        "rating": 5,
+        "review_text": "The room was clean and comfortable, and the staff handled our requests quickly."
+    },
+    {
+        "review_id": "SYN032",
+        "complaints": [
+            {
+                "complaint": "Noise disturbance due to poor sound insulation",
+                "department": "Maintenance",
+                "severity": "Medium",
+                "evidence": "Noise from the corridor disturbed us at night"
+            }
+        ],
+        "hotel_branch": "Kochi Harbour Boutique Hotel (synthetic)",
+        "stay_month": "February",
+        "rating": 1,
+        "review_text": "Noise from the corridor disturbed us at night and the sound insulation could be improved."
+    },
+    {
+        "review_id": "SYN033",
+        "complaints": [
+            {
+                "complaint": "Parking information not clearly explained",
+                "department": "Front Desk",
+                "severity": "Low",
+                "evidence": "parking availability should be explained more clearly"
+            }
+        ],
+        "hotel_branch": "Jaipur Palace View Hotel (synthetic)",
+        "stay_month": "July",
+        "rating": 4,
+        "review_text": "The stay was pleasant overall, but parking availability should be explained more clearly."
+    },
+    {
+        "review_id": "SYN034",
+        "complaints": [],
+        "hotel_branch": "Singapore Orchard Stay (synthetic)",
+        "stay_month": "December",
+        "rating": 5,
+        "review_text": "Breakfast had a good variety and the location made it easy to reach nearby attractions."
+    },
+    {
+        "review_id": "SYN035",
+        "complaints": [
+            {
+                "complaint": "Breakfast service was slow",
+                "department": "Food",
+                "severity": "Medium",
+                "evidence": "Breakfast service was slow"
+            },
+            {
+                "complaint": "Items were not replenished on time",
+                "department": "Food",
+                "severity": "Medium",
+                "evidence": "several items were not replenished on time"
+            }
+        ],
+        "hotel_branch": "Dubai Creekside Hotel (synthetic)",
+        "stay_month": "May",
+        "rating": 3,
+        "review_text": "Breakfast service was slow and several items were not replenished on time."
+    },
+    {
+        "review_id": "SYN036",
+        "complaints": [
+            {
+                "complaint": "Room furniture looked dated",
+                "department": "Maintenance",
+                "severity": "Low",
+                "evidence": "room furniture looked dated"
+            }
+        ],
+        "hotel_branch": "Kuala Lumpur City Comfort (synthetic)",
+        "stay_month": "October",
+        "rating": 3,
+        "review_text": "The location was excellent and the staff were kind, but the room furniture looked dated."
+    },
+    {
+        "review_id": "SYN037",
+        "complaints": [],
+        "hotel_branch": "Chennai Marina Residency (synthetic)",
+        "stay_month": "March",
+        "rating": 4,
+        "review_text": "The room was clean and comfortable, and the staff handled our requests quickly."
+    },
+    {
+        "review_id": "SYN038",
+        "complaints": [
+            {
+                "complaint": "Inconsistent and slow cooling air conditioning",
+                "department": "Maintenance",
+                "severity": "Medium",
+                "evidence": "air conditioning was inconsistent"
+            }
+        ],
+        "hotel_branch": "Bengaluru Garden Suites (synthetic)",
+        "stay_month": "August",
+        "rating": 2,
+        "review_text": "The air conditioning was inconsistent and the room took a long time to cool."
+    },
+    {
+        "review_id": "SYN039",
+        "complaints": [
+            {
+                "complaint": "Lift was slow during busy hours",
+                "department": "Maintenance",
+                "severity": "Medium",
+                "evidence": "the lift was slow during busy hours"
+            }
+        ],
+        "hotel_branch": "Mumbai Central Comfort Hotel (synthetic)",
+        "stay_month": "January",
+        "rating": 4,
+        "review_text": "The property was clean and convenient, but the lift was slow during busy hours."
+    },
+    {
+        "review_id": "SYN040",
+        "complaints": [],
+        "hotel_branch": "Hyderabad Pearl Inn (synthetic)",
+        "stay_month": "June",
+        "rating": 5,
+        "review_text": "Breakfast had a good variety and the location made it easy to reach nearby attractions."
+    },
+    {
+        "review_id": "SYN041",
+        "complaints": [
+            {
+                "complaint": "Room cleaning was insufficient",
+                "department": "Housekeeping",
+                "severity": "Low",
+                "evidence": "room needed better cleaning"
+            },
+            {
+                "complaint": "Bathroom exhaust fan not working",
+                "department": "Maintenance",
+                "severity": "Medium",
+                "evidence": "bathroom exhaust fan was not working"
+            }
+        ],
+        "hotel_branch": "Pune Riverside Hotel (synthetic)",
+        "stay_month": "November",
+        "rating": 3,
+        "review_text": "The room needed better cleaning and the bathroom exhaust fan was not working."
+    },
+    {
+        "review_id": "SYN042",
+        "complaints": [
+            {
+                "complaint": "Unreliable Wi-Fi",
+                "department": "Maintenance",
+                "severity": "Medium",
+                "evidence": "Wi-Fi could be more reliable."
+            }
+        ],
+        "hotel_branch": "Coimbatore Hill View Lodge (synthetic)",
+        "stay_month": "April",
+        "rating": 3,
+        "review_text": "Service was friendly and the room was tidy, though the Wi-Fi could be more reliable."
+    },
+    {
+        "review_id": "SYN043",
+        "complaints": [],
+        "hotel_branch": "Delhi Heritage Stay (synthetic)",
+        "stay_month": "September",
+        "rating": 5,
+        "review_text": "We enjoyed the breakfast, convenient location and courteous service throughout the stay."
+    },
+    {
+        "review_id": "SYN044",
+        "complaints": [
+            {
+                "complaint": "Noise disturbance from corridor at night",
+                "department": "Maintenance",
+                "severity": "Medium",
+                "evidence": "Noise from the corridor disturbed us at night"
+            }
+        ],
+        "hotel_branch": "Kochi Harbour Boutique Hotel (synthetic)",
+        "stay_month": "February",
+        "rating": 2,
+        "review_text": "Noise from the corridor disturbed us at night and the sound insulation could be improved."
+    },
+    {
+        "review_id": "SYN045",
+        "complaints": [
+            {
+                "complaint": "Street noise early in the morning",
+                "department": "Maintenance",
+                "severity": "Medium",
+                "evidence": "street noise was noticeable early in the morning"
+            }
+        ],
+        "hotel_branch": "Jaipur Palace View Hotel (synthetic)",
+        "stay_month": "July",
+        "rating": 4,
+        "review_text": "We liked the comfortable bed and breakfast, although street noise was noticeable early in the morning."
+    },
+    {
+        "review_id": "SYN046",
+        "complaints": [],
+        "hotel_branch": "Singapore Orchard Stay (synthetic)",
+        "stay_month": "December",
+        "rating": 5,
+        "review_text": "Breakfast had a good variety and the location made it easy to reach nearby attractions."
+    },
+    {
+        "review_id": "SYN047",
+        "complaints": [
+            {
+                "complaint": "Hot water was unreliable in the morning",
+                "department": "Maintenance",
+                "severity": "Medium",
+                "evidence": "Hot water was unreliable in the morning"
+            },
+            {
+                "complaint": "Maintenance took time to respond",
+                "department": "Maintenance",
+                "severity": "Medium",
+                "evidence": "maintenance took time to respond"
+            }
+        ],
+        "hotel_branch": "Dubai Creekside Hotel (synthetic)",
+        "stay_month": "May",
+        "rating": 1,
+        "review_text": "Hot water was unreliable in the morning and maintenance took time to respond."
+    },
+    {
+        "review_id": "SYN048",
+        "complaints": [
+            {
+                "complaint": "Street noise early in the morning",
+                "department": "Maintenance",
+                "severity": "Medium",
+                "evidence": "street noise was noticeable early in the morning"
+            }
+        ],
+        "hotel_branch": "Kuala Lumpur City Comfort (synthetic)",
+        "stay_month": "October",
+        "rating": 3,
+        "review_text": "We liked the comfortable bed and breakfast, although street noise was noticeable early in the morning."
+    },
+    {
+        "review_id": "SYN049",
+        "complaints": [],
+        "hotel_branch": "Chennai Marina Residency (synthetic)",
+        "stay_month": "March",
+        "rating": 4,
+        "review_text": "The room was clean and comfortable, and the staff handled our requests quickly."
+    },
+    {
+        "review_id": "SYN050",
+        "complaints": [
+            {
+                "complaint": "Wi-Fi connection kept dropping",
+                "department": "Maintenance",
+                "severity": "Medium",
+                "evidence": "Wi-Fi connection kept dropping"
+            },
+            {
+                "complaint": "Limited power outlets at desk area",
+                "department": "Maintenance",
+                "severity": "Low",
+                "evidence": "desk area had limited power outlets"
+            }
+        ],
+        "hotel_branch": "Bengaluru Garden Suites (synthetic)",
+        "stay_month": "August",
+        "rating": 2,
+        "review_text": "The Wi-Fi connection kept dropping and the desk area had limited power outlets."
+    },
+    {
+        "review_id": "SYN051",
+        "complaints": [
+            {
+                "complaint": "Unreliable Wi-Fi",
+                "department": "Maintenance",
+                "severity": "Medium",
+                "evidence": "Wi-Fi could be more reliable"
+            }
+        ],
+        "hotel_branch": "Mumbai Central Comfort Hotel (synthetic)",
+        "stay_month": "January",
+        "rating": 4,
+        "review_text": "Service was friendly and the room was tidy, though the Wi-Fi could be more reliable."
+    },
+    {
+        "review_id": "SYN052",
+        "complaints": [],
+        "hotel_branch": "Hyderabad Pearl Inn (synthetic)",
+        "stay_month": "June",
+        "rating": 5,
+        "review_text": "The room was spacious, the Wi-Fi worked well and the bathroom was spotless."
+    },
+    {
+        "review_id": "SYN053",
+        "complaints": [
+            {
+                "complaint": "Room too small with insufficient luggage space",
+                "department": "Maintenance",
+                "severity": "Medium",
+                "evidence": "The room was smaller than expected and there was not enough space for luggage."
+            }
+        ],
+        "hotel_branch": "Pune Riverside Hotel (synthetic)",
+        "stay_month": "November",
+        "rating": 3,
+        "review_text": "The room was smaller than expected and there was not enough space for luggage."
+    },
+    {
+        "review_id": "SYN054",
+        "complaints": [
+            {
+                "complaint": "Unclear parking availability information",
+                "department": "Front Desk",
+                "severity": "Low",
+                "evidence": "parking availability should be explained more clearly"
+            }
+        ],
+        "hotel_branch": "Coimbatore Hill View Lodge (synthetic)",
+        "stay_month": "April",
+        "rating": 3,
+        "review_text": "The stay was pleasant overall, but parking availability should be explained more clearly."
+    },
+    {
+        "review_id": "SYN055",
+        "complaints": [],
+        "hotel_branch": "Delhi Heritage Stay (synthetic)",
+        "stay_month": "September",
+        "rating": 5,
+        "review_text": "Check-in was smooth, the bed was comfortable and the housekeeping team was attentive."
+    },
+    {
+        "review_id": "SYN056",
+        "complaints": [
+            {
+                "complaint": "Noise disturbance at night",
+                "department": "Maintenance",
+                "severity": "Medium",
+                "evidence": "Noise from the corridor disturbed us at night"
+            }
+        ],
+        "hotel_branch": "Kochi Harbour Boutique Hotel (synthetic)",
+        "stay_month": "February",
+        "rating": 2,
+        "review_text": "Noise from the corridor disturbed us at night and the sound insulation could be improved."
+    },
+    {
+        "review_id": "SYN057",
+        "complaints": [
+            {
+                "complaint": "Room furniture looked dated",
+                "department": "Maintenance",
+                "severity": "Low",
+                "evidence": "room furniture looked dated"
+            }
+        ],
+        "hotel_branch": "Jaipur Palace View Hotel (synthetic)",
+        "stay_month": "July",
+        "rating": 4,
+        "review_text": "The location was excellent and the staff were kind, but the room furniture looked dated."
+    },
+    {
+        "review_id": "SYN058",
+        "complaints": [],
+        "hotel_branch": "Singapore Orchard Stay (synthetic)",
+        "stay_month": "December",
+        "rating": 5,
+        "review_text": "The front desk team was friendly and helped us arrange local transport."
+    },
+    {
+        "review_id": "SYN059",
+        "complaints": [
+            {
+                "complaint": "Air conditioning performance was inconsistent and slow to cool the room",
+                "department": "Maintenance",
+                "severity": "Medium",
+                "evidence": "air conditioning was inconsistent"
+            }
+        ],
+        "hotel_branch": "Dubai Creekside Hotel (synthetic)",
+        "stay_month": "May",
+        "rating": 3,
+        "review_text": "The air conditioning was inconsistent and the room took a long time to cool."
+    },
+    {
+        "review_id": "SYN060",
+        "complaints": [
+            {
+                "complaint": "Unclear parking availability information",
+                "department": "Front Desk",
+                "severity": "Low",
+                "evidence": "parking availability should be explained more clearly"
+            }
+        ],
+        "hotel_branch": "Kuala Lumpur City Comfort (synthetic)",
+        "stay_month": "October",
+        "rating": 3,
+        "review_text": "The stay was pleasant overall, but parking availability should be explained more clearly."
+    },
+    {
+        "review_id": "SYN061",
+        "complaints": [],
+        "hotel_branch": "Chennai Marina Residency (synthetic)",
+        "stay_month": "March",
+        "rating": 4,
+        "review_text": "The room was spacious, the Wi-Fi worked well and the bathroom was spotless."
+    },
+    {
+        "review_id": "SYN062",
+        "complaints": [
+            {
+                "complaint": "Noise and poor sound insulation",
+                "department": "Maintenance",
+                "severity": "Medium",
+                "evidence": "sound insulation could be improved"
+            }
+        ],
+        "hotel_branch": "Bengaluru Garden Suites (synthetic)",
+        "stay_month": "August",
+        "rating": 1,
+        "review_text": "Noise from the corridor disturbed us at night and the sound insulation could be improved."
+    },
+    {
+        "review_id": "SYN063",
+        "complaints": [
+            {
+                "complaint": "Street noise in the morning",
+                "department": "Maintenance",
+                "severity": "Medium",
+                "evidence": "street noise was noticeable early in the morning"
+            }
+        ],
+        "hotel_branch": "Mumbai Central Comfort Hotel (synthetic)",
+        "stay_month": "January",
+        "rating": 4,
+        "review_text": "We liked the comfortable bed and breakfast, although street noise was noticeable early in the morning."
+    },
+    {
+        "review_id": "SYN064",
+        "complaints": [],
+        "hotel_branch": "Hyderabad Pearl Inn (synthetic)",
+        "stay_month": "June",
+        "rating": 5,
+        "review_text": "The front desk team was friendly and helped us arrange local transport."
+    },
+    {
+        "review_id": "SYN065",
+        "complaints": [
+            {
+                "complaint": "Noise disturbance at night due to inadequate sound insulation",
+                "department": "Maintenance",
+                "severity": "Medium",
+                "evidence": "sound insulation could be improved"
+            }
+        ],
+        "hotel_branch": "Pune Riverside Hotel (synthetic)",
+        "stay_month": "November",
+        "rating": 3,
+        "review_text": "Noise from the corridor disturbed us at night and the sound insulation could be improved."
+    },
+    {
+        "review_id": "SYN066",
+        "complaints": [
+            {
+                "complaint": "Unreliable Wi‑Fi",
+                "department": "Maintenance",
+                "severity": "Medium",
+                "evidence": "Wi-Fi could be more reliable"
+            }
+        ],
+        "hotel_branch": "Coimbatore Hill View Lodge (synthetic)",
+        "stay_month": "April",
+        "rating": 3,
+        "review_text": "Service was friendly and the room was tidy, though the Wi-Fi could be more reliable."
+    },
+    {
+        "review_id": "SYN067",
+        "complaints": [],
+        "hotel_branch": "Delhi Heritage Stay (synthetic)",
+        "stay_month": "September",
+        "rating": 5,
+        "review_text": "The front desk team was friendly and helped us arrange local transport."
+    },
+    {
+        "review_id": "SYN068",
+        "complaints": [
+            {
+                "complaint": "Breakfast service was slow",
+                "department": "Food",
+                "severity": "Low",
+                "evidence": "Breakfast service was slow"
+            },
+            {
+                "complaint": "Several items were not replenished on time",
+                "department": "Food",
+                "severity": "Low",
+                "evidence": "several items were not replenished on time"
+            }
+        ],
+        "hotel_branch": "Kochi Harbour Boutique Hotel (synthetic)",
+        "stay_month": "February",
+        "rating": 2,
+        "review_text": "Breakfast service was slow and several items were not replenished on time."
+    },
+    {
+        "review_id": "SYN069",
+        "complaints": [
+            {
+                "complaint": "Street noise early in the morning",
+                "department": "Maintenance",
+                "severity": "Medium",
+                "evidence": "street noise was noticeable early in the morning"
+            }
+        ],
+        "hotel_branch": "Jaipur Palace View Hotel (synthetic)",
+        "stay_month": "July",
+        "rating": 4,
+        "review_text": "We liked the comfortable bed and breakfast, although street noise was noticeable early in the morning."
+    },
+    {
+        "review_id": "SYN070",
+        "complaints": [],
+        "hotel_branch": "Singapore Orchard Stay (synthetic)",
+        "stay_month": "December",
+        "rating": 5,
+        "review_text": "We enjoyed the breakfast, convenient location and courteous service throughout the stay."
+    }
+]

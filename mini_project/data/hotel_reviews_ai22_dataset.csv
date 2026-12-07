@@ -1,0 +1,101 @@
+review_id,hotel_branch,stay_month,rating,review_text
+PUB001,Valentina (public-review summary),May,5,Guests praised the welcoming family-run staff and their useful recommendations for local restaurants and sightseeing.
+PUB002,Grand Hotel Villa Politi (public-review summary),May,5,"The reviewer enjoyed the peaceful park setting, elegant rooms, restaurant and attractive swimming-pool area."
+PUB003,La Finestra sul Mare (public-review summary),June,5,The hosts were described as friendly and responsive; the property was near the port and local dining options.
+PUB004,La Mensa Ponderaria (public-review summary),April,5,The reviewer liked the apartment's authentic character and its central location in Tivoli.
+PUB005,The Stopover Suite House 2 (public-review summary),August,5,The guest described the property as a great place managed by amazing hosts.
+PUB006,Il Poggio Casa di Rena (public-review summary),May,5,"The reviewer appreciated the freshly painted rooms, tiled floors and shaded patio, but disliked a persistent bathroom smell."
+PUB007,Affittacamere Da Flo (public-review summary),June,5,The family liked the clean rooms and the very short walk to the beach and nearby coffee and gelato.
+PUB008,Gianicolo Penny's Garden (public-review summary),June,4,The apartment and private garden were appreciated; the reviewer noted uneven bathroom levels and a low sloping ceiling.
+PUB009,Hotel Villa Bellavista (public-review summary),August,5,"The reviewer praised the sea view, attentive staff, clean rooms and breakfast, while warning that parking involved a walk."
+PUB010,Re Dionisio Luxury Suites (public-review summary),May,5,"The guest liked the beautiful room, patio and view, although the top-floor unit became warm."
+PUB011,Hotel Silla (public-review summary),August,5,"The guest praised the location, helpful local recommendations and breakfast, and wished the stay had been longer."
+PUB012,Relais Ena (public-review summary),July,5,The breakfast and staff received praise; the reviewer suggested a shuttle because parking was far from the property.
+PUB013,Sea Room Sorrento (public-review summary),May,5,"The guest liked the convenient location near the station, clean facilities and attractive view."
+PUB014,Ostello e Camere Private Prima Luce Foresteria (public-review summary),June,5,"The reviewer praised the accommodating staff and clean facilities, especially the support during a motorcycle breakdown."
+PUB015,B&B Sorrento Central (public-review summary),June,5,"The reviewer praised the staff, comfortable beds, clean room and special breakfast accommodation for a child."
+PUB016,CinqueSuites Ortigia (public-review summary),July,4,"The guest liked the room, nearby restaurant, in-room washer and patio, but found the property difficult to identify from outside."
+PUB017,NYX Hotel Milan by Leonardo Hotels (public-review summary),July,5,"The guest reported that the hotel was clean, had good-sized rooms and was very close to the central station."
+PUB018,Residenza Dei Dogi (public-review summary),June,5,"The guest praised the historic building, location and responsive hosts who provided recommendations and arranged airport transport."
+PUB019,Relais Pensiero (public-review summary),May,5,The reviewer described the property and overall stay as excellent.
+PUB020,Antico Borgo De' Frati (public-review summary),June,5,The guest enjoyed the property overall but suggested adding air conditioning because summer temperatures can be high.
+PUB021,Double A Luxury Room (public-review summary),June,4,The guest liked the location but commented negatively on the atmosphere outside the building.
+PUB022,Hotel Trinacria (public-review summary),May,4,"The reviewer enjoyed the coffee and praised two staff members, but found the surrounding neighbourhood dirty."
+PUB023,Giuliana Apartment Vatican (public-review summary),August,5,The reviewer highlighted the easy check-in and excellent location.
+PUB024,Spazio Gagarin Residence (public-review summary),July,5,"The guest praised the newly renovated, spacious and clean rooms, comfortable beds, helpful staff and walkable location."
+PUB025,Albergo Canazei (public-review summary),July,5,The reviewer said everything was good and reported no meaningful complaint.
+PUB026,B&B Le Marie (public-review summary),August,1,The guest complained about the lack of advance notice that there was no elevator and described the service as unhelpful.
+PUB027,Hostel Brikette (public-review summary),July,5,The solo traveller described the hostel as welcoming and said they would gladly return.
+PUB028,Royal House Fiumicino (public-review summary),May,4,"The guest praised cleanliness, airport proximity, reliable shuttle service, value and friendly staff, but mentioned evening noise."
+PUB029,Abitare al 42 (public-review summary),June,5,The guest described the breakfast as outstanding and the stay as a special experience.
+PUB030,Luxury Navona (public-review summary),August,3,"The reviewer liked the location but reported a small room, drainage issue, poor lighting, noise and lack of support staff."
+SYN001,Chennai Marina Residency (synthetic),March,4,"Check-in was smooth, the bed was comfortable and the housekeeping team was attentive."
+SYN002,Bengaluru Garden Suites (synthetic),August,1,Noise from the corridor disturbed us at night and the sound insulation could be improved.
+SYN003,Mumbai Central Comfort Hotel (synthetic),January,4,"We liked the comfortable bed and breakfast, although street noise was noticeable early in the morning."
+SYN004,Hyderabad Pearl Inn (synthetic),June,5,"Check-in was smooth, the bed was comfortable and the housekeeping team was attentive."
+SYN005,Pune Riverside Hotel (synthetic),November,3,The Wi-Fi connection kept dropping and the desk area had limited power outlets.
+SYN006,Coimbatore Hill View Lodge (synthetic),April,3,"The property was clean and convenient, but the lift was slow during busy hours."
+SYN007,Delhi Heritage Stay (synthetic),September,5,The front desk team was friendly and helped us arrange local transport.
+SYN008,Kochi Harbour Boutique Hotel (synthetic),February,2,Noise from the corridor disturbed us at night and the sound insulation could be improved.
+SYN009,Jaipur Palace View Hotel (synthetic),July,4,"The location was excellent and the staff were kind, but the room furniture looked dated."
+SYN010,Singapore Orchard Stay (synthetic),December,5,Breakfast had a good variety and the location made it easy to reach nearby attractions.
+SYN011,Dubai Creekside Hotel (synthetic),May,3,The Wi-Fi connection kept dropping and the desk area had limited power outlets.
+SYN012,Kuala Lumpur City Comfort (synthetic),October,3,"We liked the comfortable bed and breakfast, although street noise was noticeable early in the morning."
+SYN013,Chennai Marina Residency (synthetic),March,4,"The property was peaceful, well maintained and good value for the price."
+SYN014,Bengaluru Garden Suites (synthetic),August,2,The room needed better cleaning and the bathroom exhaust fan was not working.
+SYN015,Mumbai Central Comfort Hotel (synthetic),January,4,"We liked the comfortable bed and breakfast, although street noise was noticeable early in the morning."
+SYN016,Hyderabad Pearl Inn (synthetic),June,5,"We enjoyed the breakfast, convenient location and courteous service throughout the stay."
+SYN017,Pune Riverside Hotel (synthetic),November,1,The room was smaller than expected and there was not enough space for luggage.
+SYN018,Coimbatore Hill View Lodge (synthetic),April,3,"We liked the comfortable bed and breakfast, although street noise was noticeable early in the morning."
+SYN019,Delhi Heritage Stay (synthetic),September,5,"The property was peaceful, well maintained and good value for the price."
+SYN020,Kochi Harbour Boutique Hotel (synthetic),February,2,The air conditioning was inconsistent and the room took a long time to cool.
+SYN021,Jaipur Palace View Hotel (synthetic),July,4,"We liked the comfortable bed and breakfast, although street noise was noticeable early in the morning."
+SYN022,Singapore Orchard Stay (synthetic),December,5,"We enjoyed the breakfast, convenient location and courteous service throughout the stay."
+SYN023,Dubai Creekside Hotel (synthetic),May,3,Hot water was unreliable in the morning and maintenance took time to respond.
+SYN024,Kuala Lumpur City Comfort (synthetic),October,3,"Service was friendly and the room was tidy, though the Wi-Fi could be more reliable."
+SYN025,Chennai Marina Residency (synthetic),March,4,The front desk team was friendly and helped us arrange local transport.
+SYN026,Bengaluru Garden Suites (synthetic),August,2,The room was smaller than expected and there was not enough space for luggage.
+SYN027,Mumbai Central Comfort Hotel (synthetic),January,4,"We liked the comfortable bed and breakfast, although street noise was noticeable early in the morning."
+SYN028,Hyderabad Pearl Inn (synthetic),June,5,The front desk team was friendly and helped us arrange local transport.
+SYN029,Pune Riverside Hotel (synthetic),November,3,The check-in process took longer than expected and staff communication was unclear.
+SYN030,Coimbatore Hill View Lodge (synthetic),April,3,"The property was clean and convenient, but the lift was slow during busy hours."
+SYN031,Delhi Heritage Stay (synthetic),September,5,"The room was clean and comfortable, and the staff handled our requests quickly."
+SYN032,Kochi Harbour Boutique Hotel (synthetic),February,1,Noise from the corridor disturbed us at night and the sound insulation could be improved.
+SYN033,Jaipur Palace View Hotel (synthetic),July,4,"The stay was pleasant overall, but parking availability should be explained more clearly."
+SYN034,Singapore Orchard Stay (synthetic),December,5,Breakfast had a good variety and the location made it easy to reach nearby attractions.
+SYN035,Dubai Creekside Hotel (synthetic),May,3,Breakfast service was slow and several items were not replenished on time.
+SYN036,Kuala Lumpur City Comfort (synthetic),October,3,"The location was excellent and the staff were kind, but the room furniture looked dated."
+SYN037,Chennai Marina Residency (synthetic),March,4,"The room was clean and comfortable, and the staff handled our requests quickly."
+SYN038,Bengaluru Garden Suites (synthetic),August,2,The air conditioning was inconsistent and the room took a long time to cool.
+SYN039,Mumbai Central Comfort Hotel (synthetic),January,4,"The property was clean and convenient, but the lift was slow during busy hours."
+SYN040,Hyderabad Pearl Inn (synthetic),June,5,Breakfast had a good variety and the location made it easy to reach nearby attractions.
+SYN041,Pune Riverside Hotel (synthetic),November,3,The room needed better cleaning and the bathroom exhaust fan was not working.
+SYN042,Coimbatore Hill View Lodge (synthetic),April,3,"Service was friendly and the room was tidy, though the Wi-Fi could be more reliable."
+SYN043,Delhi Heritage Stay (synthetic),September,5,"We enjoyed the breakfast, convenient location and courteous service throughout the stay."
+SYN044,Kochi Harbour Boutique Hotel (synthetic),February,2,Noise from the corridor disturbed us at night and the sound insulation could be improved.
+SYN045,Jaipur Palace View Hotel (synthetic),July,4,"We liked the comfortable bed and breakfast, although street noise was noticeable early in the morning."
+SYN046,Singapore Orchard Stay (synthetic),December,5,Breakfast had a good variety and the location made it easy to reach nearby attractions.
+SYN047,Dubai Creekside Hotel (synthetic),May,1,Hot water was unreliable in the morning and maintenance took time to respond.
+SYN048,Kuala Lumpur City Comfort (synthetic),October,3,"We liked the comfortable bed and breakfast, although street noise was noticeable early in the morning."
+SYN049,Chennai Marina Residency (synthetic),March,4,"The room was clean and comfortable, and the staff handled our requests quickly."
+SYN050,Bengaluru Garden Suites (synthetic),August,2,The Wi-Fi connection kept dropping and the desk area had limited power outlets.
+SYN051,Mumbai Central Comfort Hotel (synthetic),January,4,"Service was friendly and the room was tidy, though the Wi-Fi could be more reliable."
+SYN052,Hyderabad Pearl Inn (synthetic),June,5,"The room was spacious, the Wi-Fi worked well and the bathroom was spotless."
+SYN053,Pune Riverside Hotel (synthetic),November,3,The room was smaller than expected and there was not enough space for luggage.
+SYN054,Coimbatore Hill View Lodge (synthetic),April,3,"The stay was pleasant overall, but parking availability should be explained more clearly."
+SYN055,Delhi Heritage Stay (synthetic),September,5,"Check-in was smooth, the bed was comfortable and the housekeeping team was attentive."
+SYN056,Kochi Harbour Boutique Hotel (synthetic),February,2,Noise from the corridor disturbed us at night and the sound insulation could be improved.
+SYN057,Jaipur Palace View Hotel (synthetic),July,4,"The location was excellent and the staff were kind, but the room furniture looked dated."
+SYN058,Singapore Orchard Stay (synthetic),December,5,The front desk team was friendly and helped us arrange local transport.
+SYN059,Dubai Creekside Hotel (synthetic),May,3,The air conditioning was inconsistent and the room took a long time to cool.
+SYN060,Kuala Lumpur City Comfort (synthetic),October,3,"The stay was pleasant overall, but parking availability should be explained more clearly."
+SYN061,Chennai Marina Residency (synthetic),March,4,"The room was spacious, the Wi-Fi worked well and the bathroom was spotless."
+SYN062,Bengaluru Garden Suites (synthetic),August,1,Noise from the corridor disturbed us at night and the sound insulation could be improved.
+SYN063,Mumbai Central Comfort Hotel (synthetic),January,4,"We liked the comfortable bed and breakfast, although street noise was noticeable early in the morning."
+SYN064,Hyderabad Pearl Inn (synthetic),June,5,The front desk team was friendly and helped us arrange local transport.
+SYN065,Pune Riverside Hotel (synthetic),November,3,Noise from the corridor disturbed us at night and the sound insulation could be improved.
+SYN066,Coimbatore Hill View Lodge (synthetic),April,3,"Service was friendly and the room was tidy, though the Wi-Fi could be more reliable."
+SYN067,Delhi Heritage Stay (synthetic),September,5,The front desk team was friendly and helped us arrange local transport.
+SYN068,Kochi Harbour Boutique Hotel (synthetic),February,2,Breakfast service was slow and several items were not replenished on time.
+SYN069,Jaipur Palace View Hotel (synthetic),July,4,"We liked the comfortable bed and breakfast, although street noise was noticeable early in the morning."
+SYN070,Singapore Orchard Stay (synthetic),December,5,"We enjoyed the breakfast, convenient location and courteous service throughout the stay."

@@ -1,0 +1,74 @@
+review_id,hotel_branch,stay_month,rating,complaint,department,severity,evidence
+PUB006,Il Poggio Casa di Rena (public-review summary),May,5,Persistent bathroom smell,Housekeeping,Medium,persistent bathroom smell
+PUB008,Gianicolo Penny's Garden (public-review summary),June,4,Uneven bathroom levels,Maintenance,Medium,uneven bathroom levels
+PUB008,Gianicolo Penny's Garden (public-review summary),June,4,Low sloping ceiling,Maintenance,Low,low sloping ceiling
+PUB009,Hotel Villa Bellavista (public-review summary),August,5,Parking requires a walk,Front Desk,Low,parking involved a walk
+PUB012,Relais Ena (public-review summary),July,5,Parking distance too far from the property,Front Desk,Low,parking was far from the property
+PUB016,CinqueSuites Ortigia (public-review summary),July,4,Property difficult to identify from outside,Front Desk,Low,found the property difficult to identify from outside
+PUB020,Antico Borgo De' Frati (public-review summary),June,5,Lack of air conditioning,Maintenance,Medium,adding air conditioning because summer temperatures can be high
+PUB021,Double A Luxury Room (public-review summary),June,4,Negative atmosphere outside the building,Maintenance,Low,atmosphere outside the building
+PUB022,Hotel Trinacria (public-review summary),May,4,Neighbourhood was dirty,Maintenance,Low,found the surrounding neighbourhood dirty
+PUB026,B&B Le Marie (public-review summary),August,1,No advance notice about the absence of an elevator,Front Desk,Medium,lack of advance notice that there was no elevator
+PUB026,B&B Le Marie (public-review summary),August,1,Unhelpful service,Front Desk,Low,service as unhelpful
+PUB028,Royal House Fiumicino (public-review summary),May,4,Evening noise,Maintenance,Medium,evening noise
+PUB030,Luxury Navona (public-review summary),August,3,Room is too small,Maintenance,Medium,small room
+PUB030,Luxury Navona (public-review summary),August,3,Drainage problem,Maintenance,Medium,drainage issue
+PUB030,Luxury Navona (public-review summary),August,3,Poor lighting,Maintenance,Medium,poor lighting
+PUB030,Luxury Navona (public-review summary),August,3,Noise disturbance,Maintenance,Medium,noise
+PUB030,Luxury Navona (public-review summary),August,3,Lack of support staff,Front Desk,Medium,lack of support staff
+SYN002,Bengaluru Garden Suites (synthetic),August,1,Noise disturbance due to poor sound insulation,Maintenance,Medium,Noise from the corridor disturbed us at night
+SYN003,Mumbai Central Comfort Hotel (synthetic),January,4,Street noise early in the morning,Maintenance,Medium,street noise was noticeable early in the morning
+SYN005,Pune Riverside Hotel (synthetic),November,3,Wi‑Fi connection kept dropping,Maintenance,Medium,Wi-Fi connection kept dropping
+SYN005,Pune Riverside Hotel (synthetic),November,3,Limited power outlets at desk area,Maintenance,Medium,limited power outlets
+SYN006,Coimbatore Hill View Lodge (synthetic),April,3,Elevator was slow during busy hours,Maintenance,Medium,the lift was slow during busy hours
+SYN008,Kochi Harbour Boutique Hotel (synthetic),February,2,Noise disturbance due to poor sound insulation,Maintenance,Medium,Noise from the corridor disturbed us at night
+SYN009,Jaipur Palace View Hotel (synthetic),July,4,Room furniture looked dated,Maintenance,Low,room furniture looked dated
+SYN011,Dubai Creekside Hotel (synthetic),May,3,Wi‑Fi connection kept dropping,Maintenance,Medium,Wi-Fi connection kept dropping
+SYN011,Dubai Creekside Hotel (synthetic),May,3,Desk area had limited power outlets,Maintenance,Low,desk area had limited power outlets
+SYN012,Kuala Lumpur City Comfort (synthetic),October,3,Street noise was noticeable early in the morning,Maintenance,Medium,street noise was noticeable early in the morning
+SYN014,Bengaluru Garden Suites (synthetic),August,2,Room cleaning was inadequate,Housekeeping,Medium,room needed better cleaning
+SYN014,Bengaluru Garden Suites (synthetic),August,2,Bathroom exhaust fan not working,Maintenance,Medium,bathroom exhaust fan was not working
+SYN015,Mumbai Central Comfort Hotel (synthetic),January,4,Street noise in the morning,Maintenance,Medium,street noise was noticeable early in the morning
+SYN017,Pune Riverside Hotel (synthetic),November,1,Room too small and insufficient luggage space,Maintenance,Medium,room was smaller than expected and there was not enough space for luggage
+SYN018,Coimbatore Hill View Lodge (synthetic),April,3,Street noise early in the morning,Maintenance,Medium,street noise was noticeable early in the morning
+SYN020,Kochi Harbour Boutique Hotel (synthetic),February,2,Air conditioning was inconsistent and took a long time to cool,Maintenance,Medium,air conditioning was inconsistent
+SYN021,Jaipur Palace View Hotel (synthetic),July,4,Street noise was noticeable early in the morning,Maintenance,Medium,street noise was noticeable early in the morning
+SYN023,Dubai Creekside Hotel (synthetic),May,3,Hot water was unreliable in the morning,Maintenance,Medium,Hot water was unreliable in the morning
+SYN023,Dubai Creekside Hotel (synthetic),May,3,Maintenance took time to respond,Maintenance,Low,maintenance took time to respond
+SYN024,Kuala Lumpur City Comfort (synthetic),October,3,Unreliable Wi-Fi,Maintenance,Medium,Wi-Fi could be more reliable
+SYN026,Bengaluru Garden Suites (synthetic),August,2,Room size too small and insufficient luggage space,Maintenance,Medium,not enough space for luggage
+SYN027,Mumbai Central Comfort Hotel (synthetic),January,4,Street noise early in the morning,Maintenance,Medium,street noise was noticeable early in the morning
+SYN029,Pune Riverside Hotel (synthetic),November,3,Check-in process took longer than expected,Front Desk,Medium,check-in process took longer than expected
+SYN029,Pune Riverside Hotel (synthetic),November,3,Staff communication was unclear,Front Desk,Medium,staff communication was unclear
+SYN030,Coimbatore Hill View Lodge (synthetic),April,3,Lift was slow during busy hours,Maintenance,Medium,the lift was slow during busy hours
+SYN032,Kochi Harbour Boutique Hotel (synthetic),February,1,Noise disturbance due to poor sound insulation,Maintenance,Medium,Noise from the corridor disturbed us at night
+SYN033,Jaipur Palace View Hotel (synthetic),July,4,Parking information not clearly explained,Front Desk,Low,parking availability should be explained more clearly
+SYN035,Dubai Creekside Hotel (synthetic),May,3,Breakfast service was slow,Food,Medium,Breakfast service was slow
+SYN035,Dubai Creekside Hotel (synthetic),May,3,Items were not replenished on time,Food,Medium,several items were not replenished on time
+SYN036,Kuala Lumpur City Comfort (synthetic),October,3,Room furniture looked dated,Maintenance,Low,room furniture looked dated
+SYN038,Bengaluru Garden Suites (synthetic),August,2,Inconsistent and slow cooling air conditioning,Maintenance,Medium,air conditioning was inconsistent
+SYN039,Mumbai Central Comfort Hotel (synthetic),January,4,Lift was slow during busy hours,Maintenance,Medium,the lift was slow during busy hours
+SYN041,Pune Riverside Hotel (synthetic),November,3,Room cleaning was insufficient,Housekeeping,Low,room needed better cleaning
+SYN041,Pune Riverside Hotel (synthetic),November,3,Bathroom exhaust fan not working,Maintenance,Medium,bathroom exhaust fan was not working
+SYN042,Coimbatore Hill View Lodge (synthetic),April,3,Unreliable Wi-Fi,Maintenance,Medium,Wi-Fi could be more reliable.
+SYN044,Kochi Harbour Boutique Hotel (synthetic),February,2,Noise disturbance from corridor at night,Maintenance,Medium,Noise from the corridor disturbed us at night
+SYN045,Jaipur Palace View Hotel (synthetic),July,4,Street noise early in the morning,Maintenance,Medium,street noise was noticeable early in the morning
+SYN047,Dubai Creekside Hotel (synthetic),May,1,Hot water was unreliable in the morning,Maintenance,Medium,Hot water was unreliable in the morning
+SYN047,Dubai Creekside Hotel (synthetic),May,1,Maintenance took time to respond,Maintenance,Medium,maintenance took time to respond
+SYN048,Kuala Lumpur City Comfort (synthetic),October,3,Street noise early in the morning,Maintenance,Medium,street noise was noticeable early in the morning
+SYN050,Bengaluru Garden Suites (synthetic),August,2,Wi-Fi connection kept dropping,Maintenance,Medium,Wi-Fi connection kept dropping
+SYN050,Bengaluru Garden Suites (synthetic),August,2,Limited power outlets at desk area,Maintenance,Low,desk area had limited power outlets
+SYN051,Mumbai Central Comfort Hotel (synthetic),January,4,Unreliable Wi-Fi,Maintenance,Medium,Wi-Fi could be more reliable
+SYN053,Pune Riverside Hotel (synthetic),November,3,Room too small with insufficient luggage space,Maintenance,Medium,The room was smaller than expected and there was not enough space for luggage.
+SYN054,Coimbatore Hill View Lodge (synthetic),April,3,Unclear parking availability information,Front Desk,Low,parking availability should be explained more clearly
+SYN056,Kochi Harbour Boutique Hotel (synthetic),February,2,Noise disturbance at night,Maintenance,Medium,Noise from the corridor disturbed us at night
+SYN057,Jaipur Palace View Hotel (synthetic),July,4,Room furniture looked dated,Maintenance,Low,room furniture looked dated
+SYN059,Dubai Creekside Hotel (synthetic),May,3,Air conditioning performance was inconsistent and slow to cool the room,Maintenance,Medium,air conditioning was inconsistent
+SYN060,Kuala Lumpur City Comfort (synthetic),October,3,Unclear parking availability information,Front Desk,Low,parking availability should be explained more clearly
+SYN062,Bengaluru Garden Suites (synthetic),August,1,Noise and poor sound insulation,Maintenance,Medium,sound insulation could be improved
+SYN063,Mumbai Central Comfort Hotel (synthetic),January,4,Street noise in the morning,Maintenance,Medium,street noise was noticeable early in the morning
+SYN065,Pune Riverside Hotel (synthetic),November,3,Noise disturbance at night due to inadequate sound insulation,Maintenance,Medium,sound insulation could be improved
+SYN066,Coimbatore Hill View Lodge (synthetic),April,3,Unreliable Wi‑Fi,Maintenance,Medium,Wi-Fi could be more reliable
+SYN068,Kochi Harbour Boutique Hotel (synthetic),February,2,Breakfast service was slow,Food,Low,Breakfast service was slow
+SYN068,Kochi Harbour Boutique Hotel (synthetic),February,2,Several items were not replenished on time,Food,Low,several items were not replenished on time
+SYN069,Jaipur Palace View Hotel (synthetic),July,4,Street noise early in the morning,Maintenance,Medium,street noise was noticeable early in the morning
