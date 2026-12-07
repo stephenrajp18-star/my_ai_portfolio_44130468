@@ -4,6 +4,10 @@ HotelIQ is an AI-powered hotel review analysis system that extracts customer com
 
 Built using Python, Streamlit, Pandas and Groq API.
 
+🚀 **Live Demo:** https://hoteliq-review-analyzer.streamlit.app
+
+An AI-powered platform for hotel review analysis, complaint extraction, severity classification, and management response generation.
+
 ## 🚀 Features
 
 - **CSV Upload:** Upload and validate hotel review datasets.
