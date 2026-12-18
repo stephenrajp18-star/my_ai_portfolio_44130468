@@ -4,9 +4,9 @@ from pathlib import Path
 
 import pandas as pd
 import streamlit as st
+import streamlit.components.v1 as components
 
 from complaint_extractor import extract_complaints
-from groq_client import get_api_key
 from management_response import generate_management_response
 
 
@@ -65,20 +65,45 @@ st.set_page_config(
 # =====================================================
 
 st.markdown("""
+<div id="hoteliq-scroll-progress" aria-hidden="true"></div>
 <style>
+
+html {
+    scroll-behavior: smooth;
+}
 
 .stApp {
     background-color: #F8F7F3;
+    timeline-scope: --hoteliq-scroll;
+}
+
+[data-testid="stAppViewContainer"],
+section[data-testid="stMain"] {
+    scroll-timeline: --hoteliq-scroll block;
 }
 
 [data-testid="stSidebar"] {
     background-color: #EEECE4;
 }
 
+#hoteliq-scroll-progress {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    background: linear-gradient(90deg, #244D3C 0%, #4B8B6B 55%, #C89B54 100%);
+    transform-origin: 0 50%;
+    transform: scaleX(0);
+    z-index: 999999;
+    pointer-events: none;
+}
+
 .main-title {
     font-size: 38px;
     font-weight: 800;
     color: #244D3C;
+    letter-spacing: -0.02em;
 }
 
 .subtitle {
@@ -97,6 +122,7 @@ st.markdown("""
     padding: 20px;
     border-radius: 12px;
     border: 1px solid #E7E5DC;
+    transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.25s ease;
 }
 
 .metric-label {
@@ -115,6 +141,15 @@ div[data-testid="stMetric"] {
     padding: 16px;
     border-radius: 12px;
     border: 1px solid #E7E5DC;
+    box-shadow: 0 2px 8px rgba(36, 77, 60, 0.04);
+    transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+div[data-testid="stMetric"]:hover,
+.metric-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 24px rgba(36, 77, 60, 0.10);
+    border-color: #C9D6CE;
 }
 
 .stButton button {
@@ -122,15 +157,172 @@ div[data-testid="stMetric"] {
     color: white;
     border-radius: 8px;
     border: none;
+    transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.2s ease, box-shadow 0.2s ease;
 }
 
 .stButton button:hover {
     background-color: #244D3C;
     color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(36, 77, 60, 0.22);
+}
+
+.stButton button:active {
+    transform: translateY(0) scale(0.98);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    @keyframes hoteliq-hero-enter {
+        from {
+            opacity: 0;
+            transform: translateY(14px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    .main-title {
+        animation: hoteliq-hero-enter 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+
+    .subtitle {
+        animation: hoteliq-hero-enter 0.65s 0.08s cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+
+    @supports (animation-timeline: scroll()) {
+        @keyframes hoteliq-scroll-bar {
+            from {
+                transform: scaleX(0);
+            }
+            to {
+                transform: scaleX(1);
+            }
+        }
+
+        #hoteliq-scroll-progress {
+            animation: hoteliq-scroll-bar auto linear both;
+            animation-timeline: --hoteliq-scroll;
+        }
+    }
+
+    @supports ((animation-timeline: view()) and (animation-range: entry)) {
+        @keyframes hoteliq-scroll-reveal {
+            entry 0% {
+                opacity: 0;
+                transform: translateY(28px) scale(0.97);
+            }
+            entry 75%,
+            exit 15% {
+                opacity: 1;
+                transform: translateY(0) scale(1);
+            }
+            exit 100% {
+                opacity: 0.72;
+                transform: translateY(-10px) scale(0.985);
+            }
+        }
+
+        @keyframes hoteliq-chart-reveal {
+            entry 0% {
+                opacity: 0;
+                transform: translateY(34px) scale(0.95);
+            }
+            entry 80%,
+            exit 15% {
+                opacity: 1;
+                transform: translateY(0) scale(1);
+            }
+            exit 100% {
+                opacity: 0.78;
+                transform: translateY(-12px) scale(0.98);
+            }
+        }
+
+        section[data-testid="stMain"] div[data-testid="stMetric"],
+        section[data-testid="stMain"] .section-title,
+        section[data-testid="stMain"] [data-testid="stAlert"],
+        section[data-testid="stMain"] [data-testid="stDataFrame"],
+        section[data-testid="stMain"] [data-testid="stTextArea"] {
+            animation: hoteliq-scroll-reveal auto linear both;
+            animation-timeline: view();
+        }
+
+        section[data-testid="stMain"] [data-testid="stVegaLiteChart"],
+        section[data-testid="stMain"] [data-testid="stArrowVegaLiteChart"] {
+            animation: hoteliq-chart-reveal auto linear both;
+            animation-timeline: view();
+        }
+    }
+
+    /* Fallback class driven by IntersectionObserver when native CSS view() timeline is unsupported */
+    .hoteliq-reveal-init {
+        opacity: 0;
+        transform: translateY(24px) scale(0.97);
+        transition: opacity 0.55s cubic-bezier(0.22, 1, 0.36, 1), transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .hoteliq-reveal-visible {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
 }
 
 </style>
 """, unsafe_allow_html=True)
+
+components.html("""
+<script>
+(function() {
+  try {
+    const doc = window.parent.document;
+    const win = window.parent;
+    if (!win.matchMedia('(prefers-reduced-motion: no-preference)').matches) return;
+
+    const scroller = doc.querySelector('[data-testid="stAppViewContainer"]')
+      || doc.querySelector('section[data-testid="stMain"]')
+      || doc.documentElement;
+    const progressEl = doc.getElementById('hoteliq-scroll-progress');
+
+    if (progressEl && !CSS.supports('animation-timeline', 'scroll()')) {
+      const updateProgress = () => {
+        const scrollTop = scroller === doc.documentElement ? win.scrollY : scroller.scrollTop;
+        const maxScroll = (scroller.scrollHeight - scroller.clientHeight) || 1;
+        const ratio = Math.min(1, Math.max(0, scrollTop / maxScroll));
+        progressEl.style.transform = 'scaleX(' + ratio + ')';
+      };
+      (scroller === doc.documentElement ? win : scroller).addEventListener('scroll', updateProgress, { passive: true });
+      updateProgress();
+    }
+
+    if (!CSS.supports('(animation-timeline: view()) and (animation-range: entry)')) {
+      const targets = doc.querySelectorAll(
+        'section[data-testid="stMain"] [data-testid="stMetric"], ' +
+        'section[data-testid="stMain"] [data-testid="stDataFrame"], ' +
+        'section[data-testid="stMain"] [data-testid="stVegaLiteChart"], ' +
+        'section[data-testid="stMain"] .section-title'
+      );
+      const observer = new IntersectionObserver((entries) => {
+        for (const entry of entries) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('hoteliq-reveal-visible');
+            entry.target.classList.remove('hoteliq-reveal-init');
+          }
+        }
+      }, { threshold: 0.12 });
+
+      targets.forEach((el) => {
+        if (!el.classList.contains('hoteliq-reveal-visible')) {
+          el.classList.add('hoteliq-reveal-init');
+          observer.observe(el);
+        }
+      });
+    }
+  } catch (e) {}
+})();
+</script>
+""", height=0)
 
 
 # =====================================================
@@ -254,20 +446,6 @@ uploaded_file = st.sidebar.file_uploader(
     "Upload Hotel Review Dataset",
     type=["csv"]
 )
-
-custom_api_key = st.sidebar.text_input(
-    "Groq API Key (optional override)",
-    type="password",
-    help="Leave blank to use GROQ_API_KEY from Streamlit Secrets or .env."
-)
-
-active_api_key = get_api_key(custom_api_key)
-if active_api_key:
-    st.sidebar.success("Groq API Key: Configured")
-else:
-    st.sidebar.warning(
-        "Groq API Key not detected. Set GROQ_API_KEY in Secrets/.env or paste above for live AI calls."
-    )
 
 page = st.sidebar.radio(
     "Navigation",
@@ -530,12 +708,11 @@ if page == "Overview":
         if not live_review_text.strip():
             st.warning("Please enter a customer review to analyze.")
         else:
-            with st.spinner("Analyzing review using Groq AI..."):
+            with st.spinner("Analyzing review with AI..."):
                 try:
                     live_result = extract_complaints(
                         review_id="LIVE_PREVIEW",
-                        review_text=live_review_text,
-                        api_key=custom_api_key or None
+                        review_text=live_review_text
                     )
                     st.session_state["live_extraction_result"] = live_result
                 except Exception as error:
@@ -559,14 +736,13 @@ if page == "Overview":
                 "Generate Management Response for Top Complaint",
                 key="generate_live_management_response"
             ):
-                with st.spinner("Generating management response using Groq AI..."):
+                with st.spinner("Generating management response..."):
                     try:
                         live_reply = generate_management_response(
                             review_text=live_review_text,
                             complaint=first_item["complaint"],
                             department=first_item["department"],
-                            severity=first_item["severity"],
-                            api_key=custom_api_key or None
+                            severity=first_item["severity"]
                         )
                         st.session_state["live_management_response"] = live_reply
                     except Exception as error:
@@ -713,12 +889,11 @@ elif page == "AI Complaint Analysis":
         st.write("**Review:**", chosen_row["review_text"])
 
         if st.button("Extract Complaints with AI", key="extract_selected_review"):
-            with st.spinner("Extracting complaints using Groq AI..."):
+            with st.spinner("Extracting complaints with AI..."):
                 try:
                     extracted = extract_complaints(
                         review_id=str(chosen_row["review_id"]),
-                        review_text=str(chosen_row["review_text"]),
-                        api_key=custom_api_key or None
+                        review_text=str(chosen_row["review_text"])
                     )
                     st.session_state["selected_review_ai_result"] = extracted
                 except Exception as error:
@@ -987,7 +1162,7 @@ elif page == "AI Complaint Analysis":
             else:
 
                 with st.spinner(
-                    "Generating management response using Groq..."
+                    "Generating management response..."
                 ):
 
                     try:
@@ -1003,8 +1178,7 @@ elif page == "AI Complaint Analysis":
                                 ),
                                 severity=str(
                                     selected_complaint["severity"]
-                                ),
-                                api_key=custom_api_key or None
+                                )
                             )
                         )
 
@@ -1140,6 +1314,5 @@ elif page == "Reports":
 st.divider()
 
 st.caption(
-    "HotelIQ | AI-powered Hotel Review Intelligence "
-    "| Built with Python, Streamlit, Pandas and Groq"
+    "HotelIQ | AI-powered Hotel Review Intelligence"
 )
