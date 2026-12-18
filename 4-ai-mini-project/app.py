@@ -64,213 +64,186 @@ st.set_page_config(
 # 3. CUSTOM CSS
 # =====================================================
 
-st.markdown("""
-<div id="hoteliq-scroll-progress" aria-hidden="true"></div>
-<style>
+st.markdown(
+    '<div id="hoteliq-scroll-progress" aria-hidden="true"></div>',
+    unsafe_allow_html=True
+)
 
+st.markdown("""<style>
 html {
-    scroll-behavior: smooth;
+  scroll-behavior: smooth;
 }
-
 .stApp {
-    background-color: #F8F7F3;
-    timeline-scope: --hoteliq-scroll;
+  background-color: #F8F7F3;
+  timeline-scope: --hoteliq-scroll;
 }
-
 [data-testid="stAppViewContainer"],
 section[data-testid="stMain"] {
-    scroll-timeline: --hoteliq-scroll block;
+  scroll-timeline: --hoteliq-scroll block;
 }
-
 [data-testid="stSidebar"] {
-    background-color: #EEECE4;
+  background-color: #EEECE4;
 }
-
 #hoteliq-scroll-progress {
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 4px;
-    background: linear-gradient(90deg, #244D3C 0%, #4B8B6B 55%, #C89B54 100%);
-    transform-origin: 0 50%;
-    transform: scaleX(0);
-    z-index: 999999;
-    pointer-events: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 4px;
+  background: linear-gradient(90deg, #244D3C 0%, #4B8B6B 55%, #C89B54 100%);
+  transform-origin: 0 50%;
+  transform: scaleX(0);
+  z-index: 999999;
+  pointer-events: none;
 }
-
 .main-title {
-    font-size: 38px;
-    font-weight: 800;
-    color: #244D3C;
-    letter-spacing: -0.02em;
+  font-size: 38px;
+  font-weight: 800;
+  color: #244D3C;
+  letter-spacing: -0.02em;
 }
-
 .subtitle {
-    color: #77786F;
-    font-size: 15px;
+  color: #77786F;
+  font-size: 15px;
 }
-
 .section-title {
-    color: #244D3C;
-    font-size: 23px;
-    font-weight: 700;
+  color: #244D3C;
+  font-size: 23px;
+  font-weight: 700;
 }
-
 .metric-card {
-    background-color: #FFFFFF;
-    padding: 20px;
-    border-radius: 12px;
-    border: 1px solid #E7E5DC;
-    transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.25s ease;
+  background-color: #FFFFFF;
+  padding: 20px;
+  border-radius: 12px;
+  border: 1px solid #E7E5DC;
+  transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.25s ease;
 }
-
 .metric-label {
-    color: #77786F;
-    font-size: 14px;
+  color: #77786F;
+  font-size: 14px;
 }
-
 .metric-value {
-    color: #244D3C;
-    font-size: 30px;
-    font-weight: 800;
+  color: #244D3C;
+  font-size: 30px;
+  font-weight: 800;
 }
-
 div[data-testid="stMetric"] {
-    background-color: white;
-    padding: 16px;
-    border-radius: 12px;
-    border: 1px solid #E7E5DC;
-    box-shadow: 0 2px 8px rgba(36, 77, 60, 0.04);
-    transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.25s ease, border-color 0.25s ease;
+  background-color: white;
+  padding: 16px;
+  border-radius: 12px;
+  border: 1px solid #E7E5DC;
+  box-shadow: 0 2px 8px rgba(36, 77, 60, 0.04);
+  transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.25s ease, border-color 0.25s ease;
 }
-
 div[data-testid="stMetric"]:hover,
 .metric-card:hover {
-    transform: translateY(-4px);
-    box-shadow: 0 12px 24px rgba(36, 77, 60, 0.10);
-    border-color: #C9D6CE;
+  transform: translateY(-4px);
+  box-shadow: 0 12px 24px rgba(36, 77, 60, 0.10);
+  border-color: #C9D6CE;
 }
-
 .stButton button {
-    background-color: #315B46;
-    color: white;
-    border-radius: 8px;
-    border: none;
-    transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.2s ease, box-shadow 0.2s ease;
+  background-color: #315B46;
+  color: white;
+  border-radius: 8px;
+  border: none;
+  transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.2s ease, box-shadow 0.2s ease;
 }
-
 .stButton button:hover {
-    background-color: #244D3C;
-    color: white;
-    transform: translateY(-2px);
-    box-shadow: 0 6px 16px rgba(36, 77, 60, 0.22);
+  background-color: #244D3C;
+  color: white;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(36, 77, 60, 0.22);
 }
-
 .stButton button:active {
-    transform: translateY(0) scale(0.98);
+  transform: translateY(0) scale(0.98);
 }
-
 @media (prefers-reduced-motion: no-preference) {
-    @keyframes hoteliq-hero-enter {
-        from {
-            opacity: 0;
-            transform: translateY(14px);
-        }
-        to {
-            opacity: 1;
-            transform: translateY(0);
-        }
+  @keyframes hoteliq-hero-enter {
+    from {
+      opacity: 0;
+      transform: translateY(14px);
     }
-
-    .main-title {
-        animation: hoteliq-hero-enter 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
+    to {
+      opacity: 1;
+      transform: translateY(0);
     }
-
-    .subtitle {
-        animation: hoteliq-hero-enter 0.65s 0.08s cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+  .main-title {
+    animation: hoteliq-hero-enter 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+  .subtitle {
+    animation: hoteliq-hero-enter 0.65s 0.08s cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+  @supports (animation-timeline: scroll()) {
+    @keyframes hoteliq-scroll-bar {
+      from {
+        transform: scaleX(0);
+      }
+      to {
+        transform: scaleX(1);
+      }
     }
-
-    @supports (animation-timeline: scroll()) {
-        @keyframes hoteliq-scroll-bar {
-            from {
-                transform: scaleX(0);
-            }
-            to {
-                transform: scaleX(1);
-            }
-        }
-
-        #hoteliq-scroll-progress {
-            animation: hoteliq-scroll-bar auto linear both;
-            animation-timeline: --hoteliq-scroll;
-        }
+    #hoteliq-scroll-progress {
+      animation: hoteliq-scroll-bar auto linear both;
+      animation-timeline: --hoteliq-scroll;
     }
-
-    @supports ((animation-timeline: view()) and (animation-range: entry)) {
-        @keyframes hoteliq-scroll-reveal {
-            entry 0% {
-                opacity: 0;
-                transform: translateY(28px) scale(0.97);
-            }
-            entry 75%,
-            exit 15% {
-                opacity: 1;
-                transform: translateY(0) scale(1);
-            }
-            exit 100% {
-                opacity: 0.72;
-                transform: translateY(-10px) scale(0.985);
-            }
-        }
-
-        @keyframes hoteliq-chart-reveal {
-            entry 0% {
-                opacity: 0;
-                transform: translateY(34px) scale(0.95);
-            }
-            entry 80%,
-            exit 15% {
-                opacity: 1;
-                transform: translateY(0) scale(1);
-            }
-            exit 100% {
-                opacity: 0.78;
-                transform: translateY(-12px) scale(0.98);
-            }
-        }
-
-        section[data-testid="stMain"] div[data-testid="stMetric"],
-        section[data-testid="stMain"] .section-title,
-        section[data-testid="stMain"] [data-testid="stAlert"],
-        section[data-testid="stMain"] [data-testid="stDataFrame"],
-        section[data-testid="stMain"] [data-testid="stTextArea"] {
-            animation: hoteliq-scroll-reveal auto linear both;
-            animation-timeline: view();
-        }
-
-        section[data-testid="stMain"] [data-testid="stVegaLiteChart"],
-        section[data-testid="stMain"] [data-testid="stArrowVegaLiteChart"] {
-            animation: hoteliq-chart-reveal auto linear both;
-            animation-timeline: view();
-        }
-    }
-
-    /* Fallback class driven by IntersectionObserver when native CSS view() timeline is unsupported */
-    .hoteliq-reveal-init {
+  }
+  @supports ((animation-timeline: view()) and (animation-range: entry)) {
+    @keyframes hoteliq-scroll-reveal {
+      entry 0% {
         opacity: 0;
-        transform: translateY(24px) scale(0.97);
-        transition: opacity 0.55s cubic-bezier(0.22, 1, 0.36, 1), transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
-    }
-
-    .hoteliq-reveal-visible {
+        transform: translateY(28px) scale(0.97);
+      }
+      entry 75%,
+      exit 15% {
         opacity: 1;
         transform: translateY(0) scale(1);
+      }
+      exit 100% {
+        opacity: 0.72;
+        transform: translateY(-10px) scale(0.985);
+      }
     }
+    @keyframes hoteliq-chart-reveal {
+      entry 0% {
+        opacity: 0;
+        transform: translateY(34px) scale(0.95);
+      }
+      entry 80%,
+      exit 15% {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+      }
+      exit 100% {
+        opacity: 0.78;
+        transform: translateY(-12px) scale(0.98);
+      }
+    }
+    section[data-testid="stMain"] div[data-testid="stMetric"],
+    section[data-testid="stMain"] .section-title,
+    section[data-testid="stMain"] [data-testid="stAlert"],
+    section[data-testid="stMain"] [data-testid="stDataFrame"],
+    section[data-testid="stMain"] [data-testid="stTextArea"] {
+      animation: hoteliq-scroll-reveal auto linear both;
+      animation-timeline: view();
+    }
+    section[data-testid="stMain"] [data-testid="stVegaLiteChart"],
+    section[data-testid="stMain"] [data-testid="stArrowVegaLiteChart"] {
+      animation: hoteliq-chart-reveal auto linear both;
+      animation-timeline: view();
+    }
+  }
+  .hoteliq-reveal-init {
+    opacity: 0;
+    transform: translateY(24px) scale(0.97);
+    transition: opacity 0.55s cubic-bezier(0.22, 1, 0.36, 1), transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  .hoteliq-reveal-visible {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
 }
-
-</style>
-""", unsafe_allow_html=True)
+</style>""", unsafe_allow_html=True)
 
 components.html("""
 <script>
