@@ -1,14 +1,52 @@
+import os
+import sys
+import unittest
+from types import SimpleNamespace
+from unittest.mock import MagicMock, patch
 
-from groq_client import test_groq_connection
+import groq_client
+from groq_client import get_api_key, test_groq_connection
 
-try:
-    result = test_groq_connection()
 
-    print("\nGroq Response:")
-    print(result)
+class TestGroqClient(unittest.TestCase):
+    """Unit tests for Groq API key lookup and connection helper."""
 
-    print("\nSUCCESS: Groq API is connected!")
+    def test_get_api_key_prefers_explicit_override(self):
+        self.assertEqual(get_api_key("test-override-key"), "test-override-key")
 
-except Exception as e:
-    print("\nGroq connection failed.")
-    print("Error:", str(e))
+    def test_get_api_key_reads_environment(self):
+        with patch.dict(os.environ, {"GROQ_API_KEY": "env-test-key"}, clear=False):
+            self.assertEqual(get_api_key(), "env-test-key")
+
+    def test_groq_connection_returns_model_message(self):
+        mock_client = MagicMock()
+        mock_client.chat.completions.create.return_value = SimpleNamespace(
+            choices=[
+                SimpleNamespace(
+                    message=SimpleNamespace(content="Groq API connection successful!")
+                )
+            ]
+        )
+
+        with patch.object(groq_client, "client", mock_client):
+            result = test_groq_connection()
+
+        self.assertEqual(result, "Groq API connection successful!")
+
+
+def run_live_test():
+    try:
+        result = test_groq_connection()
+        print("\nGroq Response:")
+        print(result)
+        print("\nSUCCESS: Groq API is connected!")
+    except Exception as error:
+        print("\nGroq connection failed.")
+        print("Error:", str(error))
+
+
+if __name__ == "__main__":
+    if "--live" in sys.argv:
+        run_live_test()
+    else:
+        unittest.main()

@@ -1,8 +1,8 @@
-
 import json
 from pathlib import Path
 
-from groq_client import client
+import groq_client
+from groq_client import get_groq_client
 
 
 # ==========================================
@@ -29,13 +29,15 @@ VALID_SEVERITIES = [
     "Critical"
 ]
 
+# Kept for backward compatibility with tests or scripts that patch `client`.
+client = groq_client.client
+
 
 # ==========================================
 # 2. LOAD EXTRACTION PROMPT
 # ==========================================
 
 def build_prompt(review_id, review_text):
-
     if not PROMPT_FILE.exists():
         raise FileNotFoundError(
             f"Prompt file not found: {PROMPT_FILE}"
@@ -43,10 +45,9 @@ def build_prompt(review_id, review_text):
 
     template = PROMPT_FILE.read_text(encoding="utf-8")
 
-    prompt = template.replace(
-        "{{REVIEW_ID}}",
-        json.dumps(str(review_id), ensure_ascii=False)
-    )
+    # Strip outer JSON quotes because the template wraps "{{REVIEW_ID}}" in quotes.
+    escaped_review_id = json.dumps(str(review_id), ensure_ascii=False)[1:-1]
+    prompt = template.replace("{{REVIEW_ID}}", escaped_review_id)
 
     prompt = prompt.replace(
         "{{REVIEW_TEXT}}",
@@ -56,16 +57,29 @@ def build_prompt(review_id, review_text):
     return prompt
 
 
+def _strip_code_fences(raw_text):
+    text = raw_text.strip()
+    if text.startswith("```"):
+        lines = text.splitlines()
+        if lines and lines[0].startswith("```"):
+            lines = lines[1:]
+        if lines and lines[-1].strip() == "```":
+            lines = lines[:-1]
+        text = "\n".join(lines).strip()
+    return text
+
+
 # ==========================================
 # 3. AI COMPLAINT EXTRACTION
 # ==========================================
 
-def extract_complaints(review_id, review_text):
-
+def extract_complaints(review_id, review_text, api_key=None):
     if not isinstance(review_text, str) or not review_text.strip():
         raise ValueError("Review text cannot be empty.")
 
-    response = client.chat.completions.create(
+    active_client = client if (api_key is None and client is not None) else get_groq_client(api_key)
+
+    response = active_client.chat.completions.create(
         model=MODEL_NAME,
         messages=[
             {
@@ -90,7 +104,7 @@ def extract_complaints(review_id, review_text):
 
     result = response.choices[0].message.content
 
-    if not result:
+    if not result or not result.strip():
         raise ValueError("Groq returned an empty response.")
 
     # ==========================================
@@ -98,7 +112,7 @@ def extract_complaints(review_id, review_text):
     # ==========================================
 
     try:
-        data = json.loads(result)
+        data = json.loads(_strip_code_fences(result))
     except json.JSONDecodeError as error:
         raise ValueError(
             "Groq returned invalid JSON."
@@ -107,7 +121,7 @@ def extract_complaints(review_id, review_text):
     if not isinstance(data, dict):
         raise ValueError("AI response must be a JSON object.")
 
-    if data.get("review_id") != str(review_id):
+    if str(data.get("review_id", "")) != str(review_id):
         raise ValueError("AI returned an incorrect review ID.")
 
     complaints = data.get("complaints")
@@ -123,7 +137,6 @@ def extract_complaints(review_id, review_text):
     seen_evidence = set()
 
     for complaint in complaints:
-
         if not isinstance(complaint, dict):
             continue
 
@@ -150,7 +163,6 @@ def extract_complaints(review_id, review_text):
 
         # Prevent duplicate evidence phrases.
         evidence_key = evidence.strip().casefold()
-
         if evidence_key in seen_evidence:
             continue
 

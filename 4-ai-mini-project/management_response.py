@@ -1,7 +1,7 @@
-
 from pathlib import Path
 
-from groq_client import client
+import groq_client
+from groq_client import get_groq_client
 from complaint_extractor import MODEL_NAME
 
 
@@ -15,6 +15,9 @@ PROMPT_FILE = (
     BASE_DIR / "prompts" / "management_response.txt"
 )
 
+# Kept for backward compatibility with tests or scripts that patch `client`.
+client = groq_client.client
+
 
 # ==========================================
 # 2. LOAD MANAGEMENT PROMPT
@@ -26,7 +29,6 @@ def build_management_prompt(
     department,
     severity
 ):
-
     if not PROMPT_FILE.exists():
         raise FileNotFoundError(
             f"Prompt file not found: {PROMPT_FILE}"
@@ -58,9 +60,9 @@ def generate_management_response(
     review_text,
     complaint,
     department,
-    severity
+    severity,
+    api_key=None
 ):
-
     if not isinstance(review_text, str) or not review_text.strip():
         raise ValueError("Review text cannot be empty.")
 
@@ -91,7 +93,9 @@ def generate_management_response(
         severity
     )
 
-    response = client.chat.completions.create(
+    active_client = client if (api_key is None and client is not None) else get_groq_client(api_key)
+
+    response = active_client.chat.completions.create(
         model=MODEL_NAME,
         messages=[
             {
@@ -108,7 +112,8 @@ def generate_management_response(
             }
         ],
         temperature=0.4,
-        max_completion_tokens=300
+        # Sufficient budget so reasoning models emit full final content.
+        max_completion_tokens=1500
     )
 
     result = response.choices[0].message.content

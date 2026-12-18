@@ -5,6 +5,8 @@ from pathlib import Path
 import pandas as pd
 import streamlit as st
 
+from complaint_extractor import extract_complaints
+from groq_client import get_api_key
 from management_response import generate_management_response
 
 
@@ -13,6 +15,10 @@ from management_response import generate_management_response
 # =====================================================
 
 BASE_DIR = Path(__file__).resolve().parent
+
+DEFAULT_DATASET_FILE = (
+    BASE_DIR / "data" / "hotel_reviews_ai22_dataset.csv"
+)
 
 COMPLAINT_FILE = (
     BASE_DIR / "data" / "complaint_extraction_results_v2.json"
@@ -249,6 +255,20 @@ uploaded_file = st.sidebar.file_uploader(
     type=["csv"]
 )
 
+custom_api_key = st.sidebar.text_input(
+    "Groq API Key (optional override)",
+    type="password",
+    help="Leave blank to use GROQ_API_KEY from Streamlit Secrets or .env."
+)
+
+active_api_key = get_api_key(custom_api_key)
+if active_api_key:
+    st.sidebar.success("Groq API Key: Configured")
+else:
+    st.sidebar.warning(
+        "Groq API Key not detected. Set GROQ_API_KEY in Secrets/.env or paste above for live AI calls."
+    )
+
 page = st.sidebar.radio(
     "Navigation",
     [
@@ -269,29 +289,17 @@ st.sidebar.caption("HotelIQ | AI Review Intelligence")
 # 7. LOAD DATASET
 # =====================================================
 
-if uploaded_file is None:
-
-    st.info("Please upload your hotel review CSV dataset.")
-
-    st.markdown("""
-    ### Welcome to HotelIQ
-
-    Upload your hotel review dataset to access:
-
-    - Hotel review analytics
-    - Branch performance comparison
-    - AI complaint extraction
-    - Complaint severity analysis
-    - AI-generated management responses
-    - Department-wise reports
-    """)
-
-    st.stop()
-
-
 try:
 
-    df = pd.read_csv(uploaded_file)
+    if uploaded_file is not None:
+        df = pd.read_csv(uploaded_file)
+        st.sidebar.caption("Source: Uploaded CSV")
+    elif DEFAULT_DATASET_FILE.exists():
+        df = pd.read_csv(DEFAULT_DATASET_FILE)
+        st.sidebar.caption("Source: Built-in sample dataset (100 reviews)")
+    else:
+        st.info("Please upload your hotel review CSV dataset.")
+        st.stop()
 
 except Exception as error:
 
@@ -500,6 +508,78 @@ if page == "Overview":
         hide_index=True
     )
 
+    st.divider()
+
+    st.subheader("Live AI Review Analyzer")
+
+    st.caption(
+        "Test live AI complaint extraction and management response generation on any customer review."
+    )
+
+    live_review_text = st.text_area(
+        "Customer review text",
+        value=(
+            "The bathroom was dirty and the air conditioner was not working properly, "
+            "and check-in took over 40 minutes."
+        ),
+        height=100,
+        key="live_review_text_input"
+    )
+
+    if st.button("Analyze Review with AI", key="analyze_live_review"):
+        if not live_review_text.strip():
+            st.warning("Please enter a customer review to analyze.")
+        else:
+            with st.spinner("Analyzing review using Groq AI..."):
+                try:
+                    live_result = extract_complaints(
+                        review_id="LIVE_PREVIEW",
+                        review_text=live_review_text,
+                        api_key=custom_api_key or None
+                    )
+                    st.session_state["live_extraction_result"] = live_result
+                except Exception as error:
+                    st.error(f"AI complaint extraction failed: {error}")
+
+    live_result = st.session_state.get("live_extraction_result")
+    if live_result is not None:
+        extracted_list = live_result.get("complaints", [])
+        if not extracted_list:
+            st.info("No genuine hotel complaints detected in this review.")
+        else:
+            st.success(f"Extracted {len(extracted_list)} complaint(s):")
+            st.dataframe(
+                pd.DataFrame(extracted_list),
+                use_container_width=True,
+                hide_index=True
+            )
+
+            first_item = extracted_list[0]
+            if st.button(
+                "Generate Management Response for Top Complaint",
+                key="generate_live_management_response"
+            ):
+                with st.spinner("Generating management response using Groq AI..."):
+                    try:
+                        live_reply = generate_management_response(
+                            review_text=live_review_text,
+                            complaint=first_item["complaint"],
+                            department=first_item["department"],
+                            severity=first_item["severity"],
+                            api_key=custom_api_key or None
+                        )
+                        st.session_state["live_management_response"] = live_reply
+                    except Exception as error:
+                        st.error(f"Response generation failed: {error}")
+
+            if "live_management_response" in st.session_state:
+                st.text_area(
+                    "AI Management Response",
+                    value=st.session_state["live_management_response"],
+                    height=140,
+                    key="live_management_response_box"
+                )
+
 
 # =====================================================
 # 12. REVIEW EXPLORER
@@ -619,10 +699,42 @@ elif page == "AI Complaint Analysis":
 
     if complaints_df.empty:
 
-        st.warning(
-            "No AI complaint records are available for the "
-            "currently selected reviews."
+        st.info(
+            "No pre-extracted complaint records match the uploaded/filtered reviews. "
+            "Select a review below to run live AI complaint extraction."
         )
+
+        selected_row_id = st.selectbox(
+            "Choose a review to analyze",
+            filtered_df["review_id"].tolist(),
+            key="empty_page_review_select"
+        )
+        chosen_row = filtered_df[filtered_df["review_id"] == selected_row_id].iloc[0]
+        st.write("**Review:**", chosen_row["review_text"])
+
+        if st.button("Extract Complaints with AI", key="extract_selected_review"):
+            with st.spinner("Extracting complaints using Groq AI..."):
+                try:
+                    extracted = extract_complaints(
+                        review_id=str(chosen_row["review_id"]),
+                        review_text=str(chosen_row["review_text"]),
+                        api_key=custom_api_key or None
+                    )
+                    st.session_state["selected_review_ai_result"] = extracted
+                except Exception as error:
+                    st.error(f"AI complaint extraction failed: {error}")
+
+        ai_res = st.session_state.get("selected_review_ai_result")
+        if ai_res is not None:
+            items = ai_res.get("complaints", [])
+            if not items:
+                st.success("No genuine complaints detected in this review.")
+            else:
+                st.dataframe(
+                    pd.DataFrame(items),
+                    use_container_width=True,
+                    hide_index=True
+                )
 
         st.stop()
 
@@ -891,7 +1003,8 @@ elif page == "AI Complaint Analysis":
                                 ),
                                 severity=str(
                                     selected_complaint["severity"]
-                                )
+                                ),
+                                api_key=custom_api_key or None
                             )
                         )
 

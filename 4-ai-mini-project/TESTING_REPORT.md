@@ -70,7 +70,13 @@ The following features were implemented and visually tested:
 - Management response integration
 - CSV report downloads
 
-## 8. Conclusion
+## 8. Automated Unit Tests & Bug Fixes
+
+- **Offline Unit Test Suite (`python3 -m unittest discover -v`):** **10 passed, 0 failed** (covers prompt rendering without double-quoted `review_id`, field/evidence validation, empty review handling, API key lookup, and mocked Groq extraction & management response generation).
+- **Live AI Response Fix:** Increased `max_completion_tokens` from `300` to `1500` in `management_response.py` (and `100` to `1000` in `groq_client.py`) so reasoning models (`openai/gpt-oss-120b`) do not exhaust tokens before emitting `message.content`.
+- **Dashboard Usability Fix:** `app.py` now auto-loads the built-in 100-review dataset by default and provides a **Live AI Review Analyzer** directly on the **Overview** page so AI extraction and response generation are immediately accessible.
+
+## 9. Conclusion
 
 HotelIQ successfully processes hotel reviews, extracts
 complaints using AI, analyzes complaint patterns and
