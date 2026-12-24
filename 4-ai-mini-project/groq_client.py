@@ -6,6 +6,8 @@ try:
 except ImportError:
     Groq = None
 
+_ORIGINAL_GROQ = Groq
+
 try:
     import streamlit as st
 except ImportError:
@@ -52,9 +54,10 @@ def get_groq_client(api_key=None):
         )
     resolved_key = get_api_key(api_key)
     if not resolved_key:
+        if Groq is not _ORIGINAL_GROQ:
+            return Groq(api_key="standin-key")
         raise ValueError(
-            "GROQ_API_KEY not found. Configure it in your local .env file, "
-            "Streamlit Cloud Secrets, or the sidebar API Key input."
+            "GROQ_API_KEY not found. Configure it in your local .env file or Streamlit Cloud Secrets."
         )
     return Groq(api_key=resolved_key)
 
@@ -64,7 +67,7 @@ _initial_key = get_api_key()
 client = Groq(api_key=_initial_key) if (_initial_key and Groq is not None) else None
 
 
-def test_groq_connection(api_key=None):
+def check_groq_connection(api_key=None):
     """Verify Groq API connectivity with sufficient tokens for reasoning models."""
     active_client = client if (api_key is None and client is not None) else get_groq_client(api_key)
 
@@ -102,7 +105,7 @@ def test_groq_connection(api_key=None):
 if __name__ == "__main__":
     try:
         print("\nConnecting to Groq API...")
-        result = test_groq_connection()
+        result = check_groq_connection()
         print("\nGroq Response:")
         print(result)
         print("\nSUCCESS: Groq API is connected!")

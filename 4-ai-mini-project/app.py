@@ -191,8 +191,8 @@ div[data-testid="stMetric"]:hover,
   @supports ((animation-timeline: view()) and (animation-range: entry)) {
     @keyframes hoteliq-scroll-reveal {
       entry 0% {
-        opacity: 0;
-        transform: translateY(28px) scale(0.97);
+        opacity: 0.92;
+        transform: translateY(22px) scale(0.98);
       }
       entry 75%,
       exit 15% {
@@ -200,14 +200,14 @@ div[data-testid="stMetric"]:hover,
         transform: translateY(0) scale(1);
       }
       exit 100% {
-        opacity: 0.72;
-        transform: translateY(-10px) scale(0.985);
+        opacity: 0.85;
+        transform: translateY(-8px) scale(0.99);
       }
     }
     @keyframes hoteliq-chart-reveal {
       entry 0% {
-        opacity: 0;
-        transform: translateY(34px) scale(0.95);
+        opacity: 0.92;
+        transform: translateY(26px) scale(0.97);
       }
       entry 80%,
       exit 15% {
@@ -215,15 +215,14 @@ div[data-testid="stMetric"]:hover,
         transform: translateY(0) scale(1);
       }
       exit 100% {
-        opacity: 0.78;
-        transform: translateY(-12px) scale(0.98);
+        opacity: 0.85;
+        transform: translateY(-10px) scale(0.985);
       }
     }
     section[data-testid="stMain"] div[data-testid="stMetric"],
     section[data-testid="stMain"] .section-title,
     section[data-testid="stMain"] [data-testid="stAlert"],
-    section[data-testid="stMain"] [data-testid="stDataFrame"],
-    section[data-testid="stMain"] [data-testid="stTextArea"] {
+    section[data-testid="stMain"] [data-testid="stDataFrame"] {
       animation: hoteliq-scroll-reveal auto linear both;
       animation-timeline: view();
     }
@@ -234,9 +233,9 @@ div[data-testid="stMetric"]:hover,
     }
   }
   .hoteliq-reveal-init {
-    opacity: 0;
-    transform: translateY(24px) scale(0.97);
-    transition: opacity 0.55s cubic-bezier(0.22, 1, 0.36, 1), transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+    opacity: 0.92;
+    transform: translateY(18px) scale(0.985);
+    transition: opacity 0.5s cubic-bezier(0.22, 1, 0.36, 1), transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
   }
   .hoteliq-reveal-visible {
     opacity: 1;
@@ -616,51 +615,6 @@ if page == "Overview":
 
     st.divider()
 
-    left, right = st.columns(2)
-
-    with left:
-
-        st.subheader("Rating Distribution")
-
-        rating_counts = (
-            filtered_df["rating"]
-            .value_counts()
-            .sort_index()
-        )
-
-        st.bar_chart(rating_counts)
-
-    with right:
-
-        st.subheader("Branch Performance")
-
-        branch_performance = (
-            filtered_df.groupby("hotel_branch")["rating"]
-            .mean()
-            .sort_values(ascending=False)
-        )
-
-        st.bar_chart(branch_performance)
-
-    st.divider()
-
-    st.subheader("Recent Customer Reviews")
-
-    st.dataframe(
-        filtered_df[
-            [
-                "review_id",
-                "hotel_branch",
-                "rating",
-                "review_text"
-            ]
-        ].head(10),
-        use_container_width=True,
-        hide_index=True
-    )
-
-    st.divider()
-
     st.subheader("Live AI Review Analyzer")
 
     st.caption(
@@ -673,7 +627,7 @@ if page == "Overview":
             "The bathroom was dirty and the air conditioner was not working properly, "
             "and check-in took over 40 minutes."
         ),
-        height=100,
+        height=90,
         key="live_review_text_input"
     )
 
@@ -728,6 +682,51 @@ if page == "Overview":
                     height=140,
                     key="live_management_response_box"
                 )
+
+    st.divider()
+
+    left, right = st.columns(2)
+
+    with left:
+
+        st.subheader("Rating Distribution")
+
+        rating_counts = (
+            filtered_df["rating"]
+            .value_counts()
+            .sort_index()
+        )
+
+        st.bar_chart(rating_counts)
+
+    with right:
+
+        st.subheader("Branch Performance")
+
+        branch_performance = (
+            filtered_df.groupby("hotel_branch")["rating"]
+            .mean()
+            .sort_values(ascending=False)
+        )
+
+        st.bar_chart(branch_performance)
+
+    st.divider()
+
+    st.subheader("Recent Customer Reviews")
+
+    st.dataframe(
+        filtered_df[
+            [
+                "review_id",
+                "hotel_branch",
+                "rating",
+                "review_text"
+            ]
+        ].head(10),
+        use_container_width=True,
+        hide_index=True
+    )
 
 
 # =====================================================

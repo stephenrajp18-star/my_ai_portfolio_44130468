@@ -5,7 +5,7 @@ from types import SimpleNamespace
 from unittest.mock import MagicMock, patch
 
 import groq_client
-from groq_client import get_api_key, test_groq_connection
+from groq_client import check_groq_connection, get_api_key
 
 
 class TestGroqClient(unittest.TestCase):
@@ -29,14 +29,14 @@ class TestGroqClient(unittest.TestCase):
         )
 
         with patch.object(groq_client, "client", mock_client):
-            result = test_groq_connection()
+            result = check_groq_connection()
 
         self.assertEqual(result, "Groq API connection successful!")
 
 
 def run_live_test():
     try:
-        result = test_groq_connection()
+        result = check_groq_connection()
         print("\nGroq Response:")
         print(result)
         print("\nSUCCESS: Groq API is connected!")
